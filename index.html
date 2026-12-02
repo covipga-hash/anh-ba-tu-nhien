@@ -1,3158 +1,814 @@
 <!DOCTYPE html>
-
-<html lang="vi" class="scroll-smooth">
-
+<html lang="vi">
 <head>
-
-  <meta charset="UTF-8">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Anh Ba Tự Nhiên | Máy Tính Casio Cũ Chính Hãng Cho Học Sinh - Sinh Viên</title>
-
-  <meta name="description" content="Anh Ba Tự Nhiên — chỉ bán máy tính Casio, Flexio, Vinacal. Hiện có máy Casio fx-580VN X thật, ảnh thật theo từng số serial. Nhắn Messenger Page Anh Ba Tự Nhiên để mua.">
-
-  <!-- Google Fonts: Be Vietnam Pro & JetBrains Mono -->
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome 6 Icons -->
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Tailwind CSS CDN -->
-
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <script>
-
-    tailwind.config = {
-
-      theme: {
-
-        extend: {
-
-          fontFamily: {
-
-            sans: ['"Be Vietnam Pro"', 'sans-serif'],
-
-            mono: ['"JetBrains Mono"', 'monospace']
-
-          }
-
-        }
-
-      }
-
-    }
-
-  </script>
-
-  <!-- Custom Styles -->
-
-  <link rel="stylesheet" href="styles.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANH BA TỰ NHIÊN — Máy Tính Casio Thật Từng Chiếc Có Serial</title>
+  <meta
+    name="description"
+    content="Máy tính Casio cũ chính hãng, 100% Main Zin Bitex, ảnh thật từng chiếc có số serial riêng, 1 đổi 1 trong 12 tháng, đồng kiểm COD trước khi trả tiền."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-
-<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-blue-600 selection:text-white">
-
-  <!-- TOAST CONTAINER -->
-
-  <div id="toast-container" class="fixed bottom-20 md:bottom-6 right-4 sm:right-6 z-50 flex flex-col gap-2 max-w-sm w-[calc(100%-2rem)] sm:w-full pointer-events-none"></div>
-
-  <!-- TOP PROMO STRIP -->
-
-  <div class="bg-slate-900 text-slate-200 text-[11px] sm:text-xs font-medium py-2 px-4 border-b border-slate-800">
-
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5">
-
-      <div class="flex items-center gap-2 text-center sm:text-left">
-
-        <span class="bg-blue-600 text-white px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide shrink-0">
-
-          Ưu Đãi Sĩ Tử
-
+<body>
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Anh Ba Tự Nhiên - Trang chủ">
+        <span class="brand-mark" aria-hidden="true">ABTN</span>
+        <span class="brand-text">
+          <strong class="brand-title">ANH BA TỰ NHIÊN</strong>
+          <span class="brand-subtitle">Máy Tính Casio Thật Từng Chiếc Có Serial</span>
         </span>
-
-        <span class="truncate">Tặng Ebook 100 Mẹo Casio + Pin Maxell Nhật + Đồng kiểm trước khi trả tiền</span>
-
-      </div>
-
-      <div class="flex items-center gap-2 text-[11px] shrink-0 text-slate-300">
-
-        <span class="hidden lg:inline">Kỳ thi THPTQG còn:</span>
-
-        <div id="exam-countdown" class="flex items-center gap-1 font-mono font-semibold text-amber-400">
-
-          <span>Đang tính...</span>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-  <!-- STICKY HEADER -->
-
-  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
-
-      
-
-      <!-- Brand Logo -->
-
-      <a href="#" class="flex items-center gap-2.5 group shrink-0">
-
-        <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-sm group-hover:bg-blue-700 transition">
-
-          <i class="fa-solid fa-calculator text-lg"></i>
-
-        </div>
-
-        <div>
-
-          <div class="flex items-center gap-1.5">
-
-            <span class="font-extrabold text-base sm:text-lg tracking-tight text-slate-900">ANH BA TỰ NHIÊN</span>
-
-            <i class="fa-solid fa-circle-check text-blue-600 text-xs" title="Chính chủ TikTok & Facebook"></i>
-
-          </div>
-
-          <p class="text-[11px] text-slate-500 font-medium hidden sm:block">Máy tính Casio cũ tuyển chọn • Main Zin 100%</p>
-
-        </div>
-
       </a>
 
-      <!-- Desktop Search -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Mở menu điều hướng"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-      <div class="hidden md:flex flex-1 max-w-sm mx-2">
-
-        <div class="relative w-full">
-
-          <input 
-
-            type="text" 
-
-            id="search-input"
-
-            placeholder="Tìm máy: 580vnx, serial, màu, nắp..." 
-
-            class="w-full bg-slate-100/80 hover:bg-slate-100 focus:bg-white text-xs rounded-xl pl-9 pr-4 py-2 border border-slate-200 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-100 transition"
-
-          />
-
-          <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-xs"></i>
-
-        </div>
-
-      </div>
-
-      <!-- Desktop Nav Links -->
-
-      <nav class="hidden lg:flex items-center gap-5 text-xs font-semibold text-slate-600">
-
-        <a href="#products-section" class="hover:text-blue-600 transition">Kho Máy</a>
-
-        <a href="#study-hub-section" class="hover:text-blue-600 transition text-blue-600 font-bold flex items-center gap-1"><i class="fa-solid fa-graduation-cap text-xs"></i> Học Tập</a>
-
-        <a href="#simulator-section" class="hover:text-blue-600 transition">Test Máy</a>
-
-        <a href="#serial-check-section" class="hover:text-blue-600 transition">Check Seri</a>
-
-        <a href="#tips-section" class="hover:text-blue-600 transition">Mẹo Bấm Casio</a>
-
-        <a href="#lookup-section" class="hover:text-blue-600 transition">Tra Đơn Hàng</a>
-
+      <nav class="primary-nav" id="primary-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="#kho-may" class="nav-link">Kho máy (18)</a></li>
+          <li><a href="#phong-test" class="nav-link">Phòng test</a></li>
+          <li><a href="#dat-may" class="nav-link">Đặt máy</a></li>
+          <li><a href="#khu-tu-hoc" class="nav-link">Khu tự học</a></li>
+          <li><a href="#hoi-dap" class="nav-link">Hỏi đáp</a></li>
+          <li>
+            <a
+              href="https://m.me/anh3tunhien"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-cta"
+            >
+              Messenger
+            </a>
+          </li>
+        </ul>
       </nav>
-
-      <!-- Actions -->
-
-      <div class="flex items-center gap-2">
-
-        <a 
-
-          href="https://m.me/anh3tunhien" 
-
-          target="_blank" 
-
-          rel="noopener noreferrer"
-
-          class="hidden xl:inline-flex items-center gap-1.5 px-3 py-1.5 bg-slate-900 hover:bg-black text-white rounded-xl text-xs font-semibold transition"
-
-          title="Nhắn qua Messenger Page Anh Ba Tự Nhiên"
-
-        >
-
-          <i class="fa-brands fa-facebook-messenger"></i>
-
-          <span>Messenger</span>
-
-        </a>
-
-        <a 
-
-          href="https://www.tiktok.com/@anh3tunhien" 
-
-          target="_blank" 
-
-          rel="noopener noreferrer"
-
-          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-semibold transition"
-
-          title="TikTok @anh3tunhien"
-
-        >
-
-          <i class="fa-brands fa-tiktok"></i>
-
-          <span>TikTok</span>
-
-        </a>
-
-        <a 
-
-          href="https://www.facebook.com/anh3tunhien/" 
-
-          target="_blank" 
-
-          rel="noopener noreferrer"
-
-          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-blue-50 hover:bg-blue-100 text-blue-700 rounded-xl text-xs font-semibold transition border border-blue-200/70"
-
-          title="Fanpage Facebook"
-
-        >
-
-          <i class="fa-brands fa-facebook"></i>
-
-          <span>Facebook</span>
-
-        </a>
-
-        
-
-      </div>
-
     </div>
-
-    <!-- Mobile Search Strip -->
-
-    <div class="md:hidden px-4 pb-2.5 pt-0.5">
-
-      <div class="relative w-full">
-
-        <input 
-
-          type="text" 
-
-          id="search-input-mobile"
-
-          placeholder="Tìm máy: fx-580VN X, serial, màu, nắp..." 
-
-          class="w-full bg-slate-100 text-xs rounded-xl pl-9 pr-4 py-2 border border-slate-200 focus:bg-white focus:border-blue-500 focus:outline-none"
-
-        />
-
-        <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-xs"></i>
-
-      </div>
-
-    </div>
-
   </header>
 
-  <!-- PROMINENT SALES POLICY BANNER (Chính Sách Bán Hàng) -->
-
-  <aside class="bg-gradient-to-r from-blue-700 via-indigo-700 to-blue-800 text-white py-2 px-3 sm:px-4 shadow-sm border-b border-indigo-900/40">
-
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-1.5 md:gap-3 text-center md:text-left">
-
-      <div class="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-amber-300 shrink-0">
-
-        <i class="fa-solid fa-shield-heart text-sm"></i>
-
-        <span>Chính Sách Bán Hàng:</span>
-
-      </div>
-
-      <div class="w-full md:w-auto flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-xs sm:text-sm font-extrabold text-white text-center">
-
-        <span>Ship COD không cọc</span>
-
-        <span class="text-amber-300 font-bold select-none">—</span>
-
-        <span>Kiểm tra trước khi thanh toán</span>
-
-        <span class="text-amber-300 font-bold select-none">—</span>
-
-        <span class="text-amber-300">Bao test</span>
-
-      </div>
-
-      <a 
-
-        href="https://m.me/anh3tunhien" 
-
-        target="_blank" 
-
-        rel="noopener noreferrer"
-
-        class="hidden lg:inline-flex items-center gap-1.5 text-xs bg-black/40 hover:bg-black/70 px-3 py-1 rounded-full text-slate-100 font-semibold border border-white/20 transition shrink-0"
-
-      >
-
-        <i class="fa-brands fa-facebook-messenger"></i> Messenger Page Anh Ba Tự Nhiên
-
-      </a>
-
-    </div>
-
-  </aside>
-
-  <!-- CLEAN MODERN HERO SECTION -->
-
-  <section class="bg-math-grid border-b border-slate-200/80 py-10 sm:py-16">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-
-        
-
-        <!-- Left Copy -->
-
-        <div class="lg:col-span-7 space-y-6">
-
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 shadow-sm text-xs font-semibold text-slate-700">
-
-            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-
-            <span>Kho máy tuyển chọn bởi <strong>Anh Ba Tự Nhiên</strong> (TikTok &amp; Facebook)</span>
-
+  <main>
+    <!-- HERO -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>100% Main Zin Bitex • 1 đổi 1 trong 12 tháng • Đồng kiểm COD</span>
           </div>
 
-          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.18]">
-
-            Máy tính Casio cũ chính hãng <br class="hidden sm:block"/>
-
-            <span class="text-blue-600">Ảnh thật từng chiếc, có số serial riêng</span>
-
+          <h1 class="hero-title">
+            Máy tính Casio cũ chính hãng, ảnh thật từng chiếc có số serial riêng
           </h1>
 
-          <p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl">
-
-            Chỉ bán máy tính <strong>Casio, Flexio, Vinacal</strong>. Hiện kho có máy <strong>Casio fx-580VN X</strong> thật, mỗi máy một số serial, một bộ ảnh thật trước/sau. Máy <strong>Flexio / Vinacal</strong> sẽ lên sau khi Cơ có máy thật trong kho.
-
+          <p class="hero-desc">
+            Chỉ bán Casio, Flexio, Vinacal. Hiện kho chỉ có máy thật
+            <strong>Casio fx-580VN X</strong>, mỗi máy 1 số serial riêng, ảnh thật trước/sau
+            (Flexio / Vinacal sẽ lên sau khi có máy thật).
           </p>
 
-          <!-- Clean CTAs -->
-
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
-
-            <a 
-
-              href="#products-section" 
-
-              class="px-6 py-3.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold text-sm shadow-md shadow-blue-600/20 transition flex items-center justify-center gap-2"
-
-            >
-
-              <i class="fa-solid fa-store"></i> Xem Máy Thật Trong Kho
-
+          <div class="hero-actions">
+            <a href="#kho-may" class="btn btn-primary btn-lg">
+              Xem 18 máy trong kho
             </a>
-
-            <a 
-
-              href="#simulator-section" 
-
-              class="px-6 py-3.5 bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 rounded-xl font-bold text-sm transition flex items-center justify-center gap-2"
-
-            >
-
-              <i class="fa-solid fa-microchip text-blue-600"></i> Thử Test Máy Online
-
-            </a>
-
-            <a 
-
-              href="https://m.me/anh3tunhien" 
-
-              target="_blank" 
-
+            <a
+              href="https://m.me/anh3tunhien"
+              target="_blank"
               rel="noopener noreferrer"
-
-              class="px-5 py-3.5 bg-slate-900 hover:bg-black text-white rounded-xl font-bold text-sm shadow-md transition flex items-center justify-center gap-2"
-
-              title="Nhắn qua Messenger Page Anh Ba Tự Nhiên"
-
+              class="btn btn-outline-navy btn-lg"
             >
-
-              <i class="fa-brands fa-facebook-messenger text-base"></i>
-
-              <span>Nhắn qua Messenger Page Anh Ba Tự Nhiên</span>
-
+              Nhắn Messenger Page Anh Ba Tự Nhiên
             </a>
-
           </div>
 
-          <!-- 4 Clean Trust Pills -->
-
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-slate-200/80 text-xs">
-
-            <div class="flex items-center gap-2 text-slate-700 font-semibold">
-
-              <i class="fa-solid fa-shield-check text-emerald-600 text-base"></i>
-
-              <span>100% Main Zin Bitex</span>
-
-            </div>
-
-            <div class="flex items-center gap-2 text-slate-700 font-semibold">
-
-              <i class="fa-solid fa-arrows-rotate text-blue-600 text-base"></i>
-
-              <span>1 Đổi 1 Trong 12T</span>
-
-            </div>
-
-            <div class="flex items-center gap-2 text-slate-700 font-semibold">
-
-              <i class="fa-solid fa-box-open text-amber-600 text-base"></i>
-
-              <span>Đồng Kiểm COD</span>
-
-            </div>
-
-            <div class="flex items-center gap-2 text-slate-700 font-semibold">
-
-              <i class="fa-solid fa-book-open text-indigo-600 text-base"></i>
-
-              <span>Tặng Ebook Mẹo 9+</span>
-
-            </div>
-
-          </div>
-
-        </div>
-
-<!-- Right Clean Product Spotlight Card -->
-        <div class="lg:col-span-5">
-          <div class="bg-white rounded-3xl border border-slate-200 p-5 shadow-xl shadow-slate-200/60 max-w-md mx-auto">
-            <div class="flex items-center justify-between mb-3">
-              <span class="px-2.5 py-1 bg-emerald-50 text-emerald-700 border border-emerald-200 rounded-lg text-[11px] font-bold">Máy thật trong kho</span>
-              <span class="text-xs font-bold text-slate-500">2 tem • Nắp trắng Đẹp</span>
-            </div>
-            <div class="relative rounded-2xl bg-slate-100 overflow-hidden aspect-[4/3] mb-4">
-              <img src="assets/images/machines/sn-000C0084703C-truoc.jpg" alt="Casio fx-580VN X đen, SN 000C0084703C" class="w-full h-full object-cover" />
-              <div class="absolute bottom-3 left-3 bg-slate-900/85 backdrop-blur text-white text-[11px] font-semibold px-3 py-1 rounded-lg">Ảnh thật máy của Cơ • SN 000C0084703C</div>
-            </div>
-            <div class="flex items-center justify-between gap-3">
+          <div class="commitments-grid" aria-label="4 cam kết chất lượng">
+            <div class="commitment-item">
+              <span class="commitment-icon" aria-hidden="true">✓</span>
               <div>
-                <h2 class="font-bold text-slate-900 text-base">Casio fx-580VN X • Đen</h2>
-                <div class="mt-0.5"><span class="text-sm font-extrabold text-amber-600">Chờ Cơ báo giá</span></div>
-              </div>
-              <div class="flex items-center gap-2 shrink-0">
-                <a href="https://m.me/anh3tunhien" target="_blank" rel="noopener noreferrer" class="px-3 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-900 rounded-xl text-xs font-bold transition flex items-center gap-1.5" title="Nhắn qua Messenger Page Anh Ba Tự Nhiên"><i class="fa-brands fa-facebook-messenger"></i> Nhắn shop</a>
-                <button onclick="openOrderForm('may-000c0084703c')" class="px-4 py-2.5 bg-slate-900 hover:bg-blue-600 text-white rounded-xl text-xs font-bold transition shadow-sm">Đặt máy <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                <strong>100% Main Zin Bitex</strong>
+                <span>Không bán máy dựng, main sửa</span>
               </div>
             </div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- PRODUCTS CATALOG SECTION -->
-
-  <section id="products-section" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-    
-
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
-
-      <div>
-
-        <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">Kho Máy Tuyển Chọn</span>
-
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
-
-          Máy Tính Casio Thật Trong Kho
-
-        </h2>
-
-        <p class="text-slate-600 text-sm mt-1">
-
-          Chỉ bán máy tính Casio, Flexio, Vinacal. Hiện chỉ có máy Casio fx-580VN X thật (mỗi máy một serial, ảnh thật trước/sau). Máy Flexio / Vinacal sẽ lên sau khi Cơ có máy thật. Giá: chờ Cơ báo.
-
-        </p>
-
-      </div>
-
-      <div id="product-count-badge" class="text-xs font-semibold text-slate-500 bg-white px-3 py-1.5 rounded-lg border border-slate-200 self-start md:self-auto">
-
-        Đang tải danh sách...
-
-      </div>
-
-    </div>
-
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6 text-xs">
-        <div class="bg-white rounded-xl p-3.5 border border-blue-200/90 shadow-sm"><strong class="text-slate-900 text-sm block mb-1">Tem Bitex: 2 tem / 1 tem / 0 tem</strong><p class="text-slate-500 text-[11px] leading-relaxed">Số tem Bitex còn trên máy, ghi theo thư mục ảnh thật của từng máy.</p></div>
-        <div class="bg-white rounded-xl p-3.5 border border-emerald-200/90 shadow-sm"><strong class="text-slate-900 text-sm block mb-1">Nắp: Đẹp / Trung Bình / Xấu / Không nắp</strong><p class="text-slate-500 text-[11px] leading-relaxed">Tình trạng nắp trượt đi kèm, xem ảnh thật mặt trước và mặt sau.</p></div>
-        <div class="bg-white rounded-xl p-3.5 border border-amber-200/90 shadow-sm"><strong class="text-slate-900 text-sm block mb-1">Serial riêng, giá chờ báo</strong><p class="text-slate-500 text-[11px] leading-relaxed">Mỗi card là một máy duy nhất. Giá và độ mới chưa chốt, nhắn Messenger Page Anh Ba Tự Nhiên để hỏi.</p></div>
-      </div>
-
-    <!-- Filter & Sort Bar (Phân ra các hạng mục lựa chọn rõ ràng) -->
-
-    <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm mb-8 space-y-3.5">
-
-      
-
-      <!-- Hạng mục 1: Lọc theo Phân Loại Máy (4 hạng mục chuẩn) -->
-
-      <div>
-
-        <div class="flex items-center justify-between mb-2">
-
-          <span class="text-xs font-bold text-slate-700 flex items-center gap-1.5">
-
-            <i class="fa-solid fa-layer-group text-blue-600"></i> Phân loại máy:
-
-          </span>
-
-          <span class="text-[11px] text-slate-400">Chọn đúng loại nắp &amp; tem cần mua</span>
-
-        </div>
-
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
-
-          <button onclick="filterClassification('all', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-blue-600 text-white rounded-xl text-xs font-bold transition shadow-sm">
-
-            Tất Cả Phân Loại
-
-          </button>
-
-          <button onclick="filterClassification('2 tem, Có nắp Đẹp', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-semibold transition">2 tem, Có nắp Đẹp</button>
-              <button onclick="filterClassification('2 tem, Có nắp Trung Bình', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-semibold transition">2 tem, Có nắp Trung Bình</button>
-              <button onclick="filterClassification('2 tem, Có nắp Xấu', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-semibold transition">2 tem, Có nắp Xấu</button>
-              <button onclick="filterClassification('2 tem, Không nắp', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-semibold transition">2 tem, Không nắp</button>
-              <button onclick="filterClassification('1 tem, Có nắp Trung Bình', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-semibold transition">1 tem, Có nắp Trung Bình</button>
-              <button onclick="filterClassification('0 tem, Có nắp Xấu', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-semibold transition">0 tem, Có nắp Xấu</button>
-              <button onclick="filterClassification('0 tem, Có nắp Trung Bình', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-semibold transition">0 tem, Có nắp Trung Bình</button>
-              <button onclick="filterClassification('Máy chờ xác nhận model', this)" class="class-btn whitespace-nowrap px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-semibold transition">Máy chờ xác nhận model</button>
-
-        </div>
-
-      </div>
-
-<!-- Dòng máy -->
-      <div class="pt-3 border-t border-slate-100 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-        <span class="text-xs font-bold text-slate-700 mr-1 shrink-0"><i class="fa-solid fa-calculator text-blue-600"></i> Dòng:</span>
-        <button onclick="filterCategory('all', this)" class="cat-btn whitespace-nowrap px-2.5 py-1.5 bg-blue-600 text-white rounded-lg text-xs font-bold transition shadow-sm">Tất Cả</button>
-        <button onclick="filterCategory('580', this)" class="cat-btn whitespace-nowrap px-2.5 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg text-xs font-semibold transition">fx-580VN X</button>
-      </div>
-
-    </div>
-
-        <!-- Products Grid -->
-
-    <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-
-      <!-- Populated by app.js -->
-
-    </div>
-
-  </section>
-
-  <!-- INTERACTIVE CASIO DIAGNOSTIC & DEMO SIMULATOR -->
-
-  <section id="simulator-section" class="py-14 bg-slate-900 text-white">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      
-
-      <div class="max-w-2xl mb-10">
-
-        <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Hướng Dẫn Kiểm Tra Hàng</span>
-
-        <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">
-
-          Phòng Test Máy Trực Tuyến (SHIFT + 7 + ON)
-
-        </h2>
-
-        <p class="text-slate-300 text-sm mt-2">
-
-          Khi nhận máy từ shipper, bạn chỉ cần bấm đúng 3 phím <strong class="text-amber-300">SHIFT ➔ 7 ➔ ON</strong> để kiểm tra màn hình và mainboard chính hãng. Hãy bấm thử ngay trên máy giả lập dưới đây!
-
-        </p>
-
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-
-        
-
-        <!-- Virtual Calculator -->
-
-        <div class="lg:col-span-6 bg-slate-800 border border-slate-700 rounded-3xl p-5 sm:p-6 shadow-2xl">
-
-          <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-700 text-xs">
-
-            <span class="font-bold text-slate-200 tracking-wide">CASIO fx-580VN X SIMULATOR</span>
-
-            <span id="sim-status-text" class="text-emerald-400 font-mono text-[11px]">Sẵn sàng bấm phím</span>
-
-          </div>
-
-          <!-- LCD Display -->
-
-          <div id="casio-sim-screen" class="casio-lcd w-full h-36 rounded-xl border-4 border-slate-950 overflow-hidden mb-4">
-
-            <!-- Rendered by app.js -->
-
-          </div>
-
-          <!-- Pressed Keys History -->
-
-          <div class="bg-slate-950/60 px-3 py-2 rounded-xl border border-slate-700/60 text-xs font-mono mb-4 flex items-center justify-between">
-
-            <span class="text-slate-400">Phím vừa bấm:</span>
-
-            <span id="sim-key-sequence" class="text-amber-400 font-bold">Chưa bấm</span>
-
-          </div>
-
-          <!-- Keypad -->
-
-          <div class="space-y-2.5">
-
-            <div class="grid grid-cols-5 gap-2">
-
-              <button onclick="simPressKey('SHIFT')" class="calc-key py-2.5 bg-amber-600 hover:bg-amber-500 text-white rounded-lg text-xs font-bold">SHIFT</button>
-
-              <button onclick="simPressKey('OPTN')" class="calc-key py-2.5 bg-slate-700 hover:bg-slate-600 text-white rounded-lg text-xs font-bold">OPTN</button>
-
-              <button onclick="simPressKey('MENU')" class="calc-key py-2.5 bg-slate-700 hover:bg-slate-600 text-white rounded-lg text-xs font-bold">MENU</button>
-
-              <button onclick="simPressKey('AC')" class="calc-key py-2.5 bg-rose-600 hover:bg-rose-500 text-white rounded-lg text-xs font-bold">AC</button>
-
-              <button onclick="simPressKey('ON')" class="calc-key py-2.5 bg-blue-600 hover:bg-blue-500 text-white rounded-lg text-xs font-bold">ON</button>
-
+            <div class="commitment-item">
+              <span class="commitment-icon" aria-hidden="true">↻</span>
+              <div>
+                <strong>1 đổi 1 trong 12 tháng</strong>
+                <span>Bảo hành rõ theo số serial</span>
+              </div>
             </div>
-
-            <div class="grid grid-cols-4 gap-2">
-
-              <button onclick="simPressKey('7')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">7</button>
-
-              <button onclick="simPressKey('8')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">8</button>
-
-              <button onclick="simPressKey('9')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">9</button>
-
-              <button onclick="simPressKey('DEL')" class="calc-key py-2.5 bg-slate-700 hover:bg-slate-600 text-white rounded-lg text-xs font-bold">DEL</button>
-
-              <button onclick="simPressKey('4')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">4</button>
-
-              <button onclick="simPressKey('5')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">5</button>
-
-              <button onclick="simPressKey('6')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">6</button>
-
-              <button onclick="simPressKey('x')" class="calc-key py-2.5 bg-slate-700 hover:bg-slate-600 text-white rounded-lg text-sm font-bold">×</button>
-
-              <button onclick="simPressKey('1')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">1</button>
-
-              <button onclick="simPressKey('2')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">2</button>
-
-              <button onclick="simPressKey('3')" class="calc-key py-2.5 bg-slate-900 hover:bg-slate-950 text-white rounded-lg text-sm font-bold border border-slate-700">3</button>
-
-              <button onclick="simPressKey('+')" class="calc-key py-2.5 bg-slate-700 hover:bg-slate-600 text-white rounded-lg text-sm font-bold">+</button>
-
+            <div class="commitment-item">
+              <span class="commitment-icon" aria-hidden="true">◉</span>
+              <div>
+                <strong>Đồng kiểm COD trước khi trả tiền</strong>
+                <span>Mở hộp test máy đúng ảnh mới thanh toán</span>
+              </div>
             </div>
-
-            <!-- 1-Click Test & Trick Demos -->
-
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2">
-
-              <button onclick="simPressKey('TEST')" class="py-2.5 px-2 bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold rounded-xl transition flex items-center justify-center gap-1.5">
-
-                <i class="fa-solid fa-shield-check"></i> Test SHIFT 7 ON
-
-              </button>
-
-              <button onclick="simDemoTrick('cuctri')" class="py-2.5 px-2 bg-blue-600 hover:bg-blue-500 text-white text-[11px] font-bold rounded-xl transition flex items-center justify-center gap-1.5">
-
-                <i class="fa-solid fa-bolt"></i> Demo Cực Trị (580)
-
-              </button>
-
-              <button onclick="simDemoTrick('thongke')" class="py-2.5 px-2 bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-bold rounded-xl transition flex items-center justify-center gap-1.5">
-
-                <i class="fa-solid fa-chart-simple"></i> Demo Thống Kê (880)
-
-              </button>
-
+            <div class="commitment-item">
+              <span class="commitment-icon" aria-hidden="true">★</span>
+              <div>
+                <strong>Tặng Ebook 100 mẹo Casio + Pin Maxell Nhật</strong>
+                <span>Gửi kèm khi đặt máy thành công</span>
+              </div>
             </div>
-
           </div>
-
-          <div id="diagnostic-alert" class="mt-4"></div>
-
         </div>
 
-        <!-- 4 Checkpoints When Receiving COD -->
-
-        <div class="lg:col-span-6 space-y-3 text-xs">
-
-          <h3 class="text-lg font-bold text-white mb-2">
-
-            4 Bước Đồng Kiểm Khi Nhận Hàng Tại Nhà:
-
-          </h3>
-
-          <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-4 flex items-start gap-3">
-
-            <span class="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">1</span>
-
-            <div>
-
-              <strong class="text-white text-sm">Bấm test tổ hợp SHIFT + 7 + ON</strong>
-
-              <p class="text-slate-300 mt-1 leading-relaxed">Màn hình hiện Checksum ROM chuẩn Casio, sáng đều từng điểm ảnh và test đủ từng phím bấm trước mặt shipper.</p>
-
+        <aside class="hero-showcase" aria-label="Máy mẫu thực tế tại kho">
+          <div class="showcase-card">
+            <div class="showcase-top">
+              <span class="showcase-pill">Ảnh thật tại kho • #1</span>
+              <span class="showcase-serial">SN 000A0090AFCC</span>
             </div>
-
-          </div>
-
-          <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-4 flex items-start gap-3">
-
-            <span class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center shrink-0">2</span>
-
-            <div>
-
-              <strong class="text-white text-sm">Kiểm tra tem Bitex phản quang 3D</strong>
-
-              <p class="text-slate-300 mt-1 leading-relaxed">Nghiêng máy dưới ánh sáng thấy hiệu ứng cầu vồng sắc nét và chữ nổi BITEX. Hàng nhái chỉ in bệt màu.</p>
-
+            <div class="showcase-photo-wrap">
+              <img
+                src="assets/images/machines/sn-000A0090AFCC-truoc.jpg"
+                alt="Casio fx-580VN X màu xanh nhạt số serial 000A0090AFCC"
+                class="showcase-photo"
+                loading="eager"
+                onerror="this.src=window.ABTN_FALLBACK_IMG('000A0090AFCC','Xanh nhạt')"
+              />
             </div>
-
-          </div>
-
-          <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-4 flex items-start gap-3">
-
-            <span class="w-7 h-7 rounded-lg bg-blue-500/20 text-blue-400 font-bold flex items-center justify-center shrink-0">3</span>
-
-            <div>
-
-              <strong class="text-white text-sm">Cảm nhận độ nảy phím &amp; góc nhìn màn hình</strong>
-
-              <p class="text-slate-300 mt-1 leading-relaxed">Phím máy zin nảy êm, chữ in rõ nét, màn hình nhìn nghiêng 45° vẫn sắc nét không bị bóng mờ.</p>
-
+            <div class="showcase-meta">
+              <div>
+                <h2 class="showcase-name">Casio fx-580VN X • Xanh nhạt</h2>
+                <p class="showcase-sub">2 tem Bitex • Không nắp • Ảnh ngày 24/11/2026</p>
+              </div>
+              <div class="showcase-price-row">
+                <span class="price-tag">Chờ Cơ báo giá</span>
+                <a href="#kho-may" class="btn btn-sm btn-primary">Chọn từ kho (18)</a>
+              </div>
             </div>
-
           </div>
-
-          <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-4 flex items-start gap-3">
-
-            <span class="w-7 h-7 rounded-lg bg-rose-500/20 text-rose-400 font-bold flex items-center justify-center shrink-0">4</span>
-
-            <div>
-
-              <strong class="text-white text-sm">Kiểm tra tem bảo hành 1 đổi 1 của Anh Ba</strong>
-
-              <p class="text-slate-300 mt-1 leading-relaxed">Nếu phát hiện bất kỳ lỗi nhỏ nào hoặc không đúng mô tả độ mới, bạn có quyền từ chối nhận mà không mất 1đ phí ship.</p>
-
-            </div>
-
-          </div>
-
-        </div>
-
+        </aside>
       </div>
-
-    </div>
-
-  </section>
-
-  <!-- CÁCH CHECK MÃ SERI MÁY CASIO -->
-
-  <section id="serial-check-section" class="py-12 bg-slate-900 border-t border-slate-800 text-white">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      
-
-      <div class="max-w-2xl mb-8">
-
-        <span class="text-xs font-bold text-amber-400 uppercase tracking-wider">Kiểm Tra Máy Chính Hãng</span>
-
-        <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">
-
-          Cách check mã seri máy Casio
-
-        </h2>
-
-        <p class="text-slate-300 text-xs sm:text-sm mt-1">
-
-          Thao tác trực tiếp trên bàn phím máy tính cầm tay theo các bước đánh số:
-
-        </p>
-
-      </div>
-
-      <!-- 5 Step Cards -->
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 sm:gap-4 mb-4">
-
-        
-
-        <div class="bg-slate-800/90 border border-slate-700/80 rounded-2xl p-4 flex flex-col justify-between hover:border-amber-400/50 transition">
-
-          <div class="flex items-center justify-between mb-3">
-
-            <span class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">Bước 1</span>
-
-            <span class="w-6 h-6 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold flex items-center justify-center">1</span>
-
-          </div>
-
-          <div class="font-bold text-white text-sm sm:text-base">
-
-            Press Shift + 7 + ON
-
-          </div>
-
-        </div>
-
-        <div class="bg-slate-800/90 border border-slate-700/80 rounded-2xl p-4 flex flex-col justify-between hover:border-amber-400/50 transition">
-
-          <div class="flex items-center justify-between mb-3">
-
-            <span class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">Bước 2</span>
-
-            <span class="w-6 h-6 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold flex items-center justify-center">2</span>
-
-          </div>
-
-          <div class="font-bold text-white text-sm sm:text-base">
-
-            Bấm 9
-
-          </div>
-
-        </div>
-
-        <div class="bg-slate-800/90 border border-slate-700/80 rounded-2xl p-4 flex flex-col justify-between hover:border-amber-400/50 transition">
-
-          <div class="flex items-center justify-between mb-3">
-
-            <span class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">Bước 3</span>
-
-            <span class="w-6 h-6 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold flex items-center justify-center">3</span>
-
-          </div>
-
-          <div class="font-bold text-white text-sm sm:text-base">
-
-            Bấm Shift 5 lần
-
-          </div>
-
-        </div>
-
-        <div class="bg-slate-800/90 border border-slate-700/80 rounded-2xl p-4 flex flex-col justify-between hover:border-amber-400/50 transition">
-
-          <div class="flex items-center justify-between mb-3">
-
-            <span class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">Bước 4</span>
-
-            <span class="w-6 h-6 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold flex items-center justify-center">4</span>
-
-          </div>
-
-          <div class="font-bold text-white text-sm sm:text-base">
-
-            Bấm Menu
-
-          </div>
-
-        </div>
-
-        <div class="bg-slate-800/90 border border-slate-700/80 rounded-2xl p-4 flex flex-col justify-between hover:border-amber-400/50 transition">
-
-          <div class="flex items-center justify-between mb-3">
-
-            <span class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">Bước 5</span>
-
-            <span class="w-6 h-6 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold flex items-center justify-center">5</span>
-
-          </div>
-
-          <div class="font-bold text-white text-sm sm:text-base">
-
-            Bấm AC
-
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- Ghi chu duoi -->
-
-      <div class="p-3.5 bg-slate-800/70 border border-slate-700 rounded-xl text-xs text-slate-300 flex items-start gap-2.5">
-
-        <i class="fa-solid fa-circle-info text-amber-400 text-sm mt-0.5 shrink-0"></i>
-
-        <span><strong>Ghi chú:</strong> đây là cách xem seri máy để đối chiếu với seri shop gửi, giúp kiểm tra máy chính hãng trước khi nhận.</span>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- INTERACTIVE CASIO TRICK LIBRARY -->
-
-  <section id="tips-section" class="py-14 bg-slate-50 border-b border-slate-200">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      
-
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
-
-        <div>
-
-          <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">Học Thông Minh Kiểu Mới</span>
-
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
-
-            Kho Tuyệt Chiêu Bấm Máy Giải Đề Siêu Tốc
-
-          </h2>
-
-          <p class="text-slate-600 text-sm mt-1">
-
-            Học hỏi phương pháp bấm nhanh thực chiến giúp tiết kiệm 3–5 phút mỗi câu khó trong đề thi thử.
-
-          </p>
-
-        </div>
-
-      </div>
-
-      <!-- Trick Filter Pills -->
-
-      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-6">
-
-        <button onclick="filterTricks('all', this)" class="trick-filter-btn whitespace-nowrap px-3.5 py-2 bg-blue-600 text-white rounded-xl text-xs font-bold shadow-sm transition">
-
-          Tất Cả Mẹo
-
-        </button>
-
-        <button onclick="filterTricks('fx-580VN X', this)" class="trick-filter-btn whitespace-nowrap px-3.5 py-2 bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 rounded-xl text-xs font-semibold transition">
-
-          Casio fx-580VN X
-
-        </button>
-
-        <button onclick="filterTricks('fx-880BTG', this)" class="trick-filter-btn whitespace-nowrap px-3.5 py-2 bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 rounded-xl text-xs font-semibold transition">
-
-          Casio fx-880BTG
-
-        </button>
-
-        <button onclick="filterTricks('Hàm số', this)" class="trick-filter-btn whitespace-nowrap px-3.5 py-2 bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 rounded-xl text-xs font-semibold transition">
-
-          Hàm Số &amp; Cực Trị
-
-        </button>
-
-        <button onclick="filterTricks('Tích phân', this)" class="trick-filter-btn whitespace-nowrap px-3.5 py-2 bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 rounded-xl text-xs font-semibold transition">
-
-          Nguyên Hàm - Tích Phân
-
-        </button>
-
-        <button onclick="filterTricks('Xác suất & Oxyz', this)" class="trick-filter-btn whitespace-nowrap px-3.5 py-2 bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 rounded-xl text-xs font-semibold transition">
-
-          Xác Suất &amp; Oxyz
-
-        </button>
-
-      </div>
-
-      <!-- Tricks Grid -->
-
-      <div id="tricks-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-
-        <!-- Populated by app.js -->
-
-      </div>
-
-    </div>
-
-  </section>
-
-  
-
-  <!-- STUDY HUB SECTION (Khu học tập thông minh cho học sinh, sinh viên) -->
-
-  <section id="study-hub-section" class="py-14 bg-gradient-to-b from-white via-blue-50/40 to-white border-t border-slate-200">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      
-
-      <!-- Section Header -->
-
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
-
-        <div>
-
-          <div class="flex items-center gap-2 mb-2 flex-wrap">
-
-            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-blue-100 text-blue-800 border border-blue-200">
-
-              <i class="fa-solid fa-graduation-cap mr-1"></i> Góc Học Tập Sĩ Tử 2026
-
-            </span>
-
-            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200 flex items-center gap-1">
-
-              <i class="fa-solid fa-lock text-[10px]"></i> 100% Riêng Tư • Lưu Trình Duyệt (localStorage)
-
-            </span>
-
-          </div>
-
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
-
-            Khu Tự Học &amp; Ôn Thi Thông Minh
-
-          </h2>
-
-          <p class="text-slate-600 text-sm mt-1 max-w-2xl">
-
-            Sách online, bài tập bấm máy, nhắc giờ học, đếm ngược ngày thi và nhật ký ghi chú mỗi ngày — Hoàn toàn miễn phí, không cần đăng nhập.
-
-          </p>
-
-        </div>
-
-        <div class="text-xs text-slate-600 bg-white p-3 rounded-2xl border border-slate-200 shadow-sm self-start md:self-auto flex items-center gap-2.5">
-
-          <div class="w-8 h-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-
-            <i class="fa-solid fa-shield-halved text-sm"></i>
-
-          </div>
-
+    </section>
+
+    <!-- KHO MÁY -->
+    <section class="section" id="kho-may">
+      <div class="container">
+        <div class="section-header">
           <div>
-
-            <strong class="text-slate-900 block text-[11px]">Bảo mật dữ liệu cá nhân</strong>
-
-            <span class="text-[10px] text-slate-500">Chỉ lưu trong máy bạn, không gửi về server</span>
-
+            <span class="section-kicker">Kho hàng thật • Cập nhật theo Serial</span>
+            <h2 class="section-title">Kho máy Casio fx-580VN X (#1 – #18)</h2>
+            <p class="section-subtitle">
+              Chạm trực tiếp vào ảnh mỗi máy để lật xem mặt trước / mặt sau. Bấm
+              <strong>Đặt máy</strong> để điền sẵn thông tin máy vào khung đặt qua Messenger.
+            </p>
           </div>
-
+          <div class="inventory-counter" id="inventory-counter" aria-live="polite">
+            Đang hiển thị <strong>18 / 18</strong> máy thật
+          </div>
         </div>
 
+        <!-- Bộ lọc -->
+        <div class="filter-panel" aria-label="Bộ lọc kho máy">
+          <div class="filter-group">
+            <span class="filter-label">Tem Bitex:</span>
+            <div class="filter-pills" id="filter-seals" role="group" aria-label="Lọc theo số tem Bitex">
+              <button type="button" class="filter-pill is-active" data-seal="all">Tất cả</button>
+              <button type="button" class="filter-pill" data-seal="2 tem">2 tem</button>
+              <button type="button" class="filter-pill" data-seal="1 tem">1 tem</button>
+              <button type="button" class="filter-pill" data-seal="0 tem">0 tem</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Tình trạng nắp:</span>
+            <div class="filter-pills" id="filter-lid" role="group" aria-label="Lọc theo tình trạng nắp">
+              <button type="button" class="filter-pill is-active" data-lid="all">Tất cả</button>
+              <button type="button" class="filter-pill" data-lid="Đẹp">Đẹp</button>
+              <button type="button" class="filter-pill" data-lid="Trung Bình">Trung Bình</button>
+              <button type="button" class="filter-pill" data-lid="Xấu">Xấu</button>
+              <button type="button" class="filter-pill" data-lid="Không nắp">Không nắp</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lưới sản phẩm -->
+        <div class="machines-grid" id="machines-grid"></div>
+
+        <div class="empty-state is-hidden" id="empty-filter-state">
+          <p>Không có máy nào khớp đồng thời 2 bộ lọc đang chọn.</p>
+          <button type="button" class="btn btn-outline-navy" id="reset-filters-btn">
+            Xem lại cả 18 máy
+          </button>
+        </div>
       </div>
+    </section>
 
-      <!-- Bento Tab Navigation -->
-
-      <div class="bg-white p-1.5 sm:p-2 rounded-2xl border border-slate-200 shadow-sm mb-8">
-
-        <div class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0" id="study-hub-tab-bar">
-
-          <button onclick="switchStudyTab('docs', this)" class="study-tab-btn px-3.5 py-2.5 rounded-xl text-xs font-bold transition flex items-center gap-2 whitespace-nowrap bg-blue-600 text-white shadow-sm">
-
-            <i class="fa-solid fa-book-open"></i>
-
-            <span>1. Sách &amp; Tài Liệu</span>
-
-          </button>
-
-          <button onclick="switchStudyTab('quiz', this)" class="study-tab-btn px-3.5 py-2.5 rounded-xl text-xs font-bold transition flex items-center gap-2 whitespace-nowrap bg-slate-50 hover:bg-slate-100 text-slate-700">
-
-            <i class="fa-solid fa-clipboard-question text-emerald-600"></i>
-
-            <span>2. Bài Tập Bấm Máy</span>
-
-          </button>
-
-          <button onclick="switchStudyTab('reminders', this)" class="study-tab-btn px-3.5 py-2.5 rounded-xl text-xs font-bold transition flex items-center gap-2 whitespace-nowrap bg-slate-50 hover:bg-slate-100 text-slate-700">
-
-            <i class="fa-solid fa-bell text-amber-500"></i>
-
-            <span>3. Nhắc Nhở Học Tập</span>
-
-          </button>
-
-          <button onclick="switchStudyTab('exams', this)" class="study-tab-btn px-3.5 py-2.5 rounded-xl text-xs font-bold transition flex items-center gap-2 whitespace-nowrap bg-slate-50 hover:bg-slate-100 text-slate-700">
-
-            <i class="fa-solid fa-hourglass-half text-indigo-600"></i>
-
-            <span>4. Đếm Ngày Thi</span>
-
-          </button>
-
-          <button onclick="switchStudyTab('notes', this)" class="study-tab-btn px-3.5 py-2.5 rounded-xl text-xs font-bold transition flex items-center gap-2 whitespace-nowrap bg-slate-50 hover:bg-slate-100 text-slate-700">
-
-            <i class="fa-solid fa-calendar-check text-rose-500"></i>
-
-            <span>5. Tự Note Ngày</span>
-
-          </button>
-
-                  <button onclick="switchStudyTab('leaderboard', this)" class="study-tab-btn px-3.5 py-2.5 rounded-xl text-xs font-bold transition flex items-center gap-2 whitespace-nowrap bg-slate-50 hover:bg-slate-100 text-slate-700">
-            <i class="fa-solid fa-trophy text-amber-500"></i>
-            <span>6. Bảng Xếp Hạng</span>
-          </button>
+    <!-- PHÒNG TEST MÁY -->
+    <section class="section section-alt" id="phong-test">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Kiểm tra máy chuẩn Casio</span>
+            <h2 class="section-title">Phòng Test Máy Trực Tuyến (SHIFT + 7 + ON)</h2>
+            <p class="section-subtitle">
+              Thực hành trước thao tác vào chế độ kiểm tra chính hãng để lúc nhận hàng COD bạn tự test nhanh trong 30 giây.
+            </p>
+          </div>
         </div>
 
-      </div>
-
-      <!-- ========================================== -->
-
-      <!-- TAB 1: SÁCH ONLINE & TÀI LIỆU -->
-
-      <!-- ========================================== -->
-
-      <div id="study-tab-docs" class="study-tab-content space-y-6">
-
-        
-
-        <!-- Technical Limits & Policy Notice (2 tầng rõ ràng) -->
-
-        <div class="p-4 bg-amber-50 border border-amber-200/90 rounded-2xl text-xs text-amber-950 flex flex-col md:flex-row md:items-center justify-between gap-3 shadow-sm">
-
-          <div class="flex items-start gap-2.5">
-
-            <div class="w-8 h-8 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 text-base">
-
-              <i class="fa-solid fa-triangle-exclamation"></i>
-
-            </div>
-
-            <div class="leading-relaxed">
-
-              <strong class="text-amber-900 block font-extrabold text-xs">Lưu ý kỹ thuật quan trọng về tài liệu:</strong>
-
-              Web đang chạy dạng tĩnh trên GitHub Pages (chưa có server backend riêng), do đó tài liệu bạn tải lên chưa thể tự động hiển thị cho mọi người khác xem ngay.
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2 text-[11px] text-amber-900">
-
-                <div class="bg-white/80 p-2 rounded-xl border border-amber-200/60">
-
-                  <strong>1. Dùng cho riêng bạn:</strong> Lưu vào máy (IndexedDB), xem lại &amp; tải về bất kỳ lúc nào, riêng tư 100%.
-
-                </div>
-
-                <div class="bg-white/80 p-2 rounded-xl border border-amber-200/60">
-
-                  <strong>2. Đóng góp cho cộng đồng:</strong> Lưu vào "Chờ duyệt", gửi shop qua Zalo/Messenger để shop kiểm duyệt và duyệt đăng.
-
-                </div>
-
+        <div class="test-room-grid">
+          <!-- Máy mô phỏng -->
+          <div class="sim-card">
+            <div class="sim-header">
+              <div>
+                <span class="sim-badge">fx-580VN X Simulator</span>
+                <h3 class="sim-title">Mô phỏng bấm SHIFT → 7 → ON</h3>
               </div>
-
+              <span class="sim-step-badge" id="sim-step-badge">Bước 0/3</span>
             </div>
 
-          </div>
-
-          <button onclick="openUploadDocModal('contrib')" class="py-2.5 px-4 bg-amber-500 hover:bg-amber-600 text-white rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5 shrink-0 shadow-sm self-start md:self-auto">
-
-            <i class="fa-solid fa-hand-holding-heart"></i>
-
-            <span>Đóng Góp Tài Liệu</span>
-
-          </button>
-
-        </div>
-
-        <!-- Document Categories Switcher & Upload CTA -->
-
-        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-3.5">
-
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100">
-
-            <!-- Document Sub-categories -->
-
-            <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
-
-              <button id="btn-doc-cat-lib" onclick="switchDocCategory('library', this)" class="doc-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-sm transition whitespace-nowrap">
-
-                <i class="fa-solid fa-book-bookmark mr-1"></i> Sách Mẫu
-
-              </button>
-
-              <button id="btn-doc-cat-community" onclick="switchDocCategory('community', this)" class="doc-cat-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition whitespace-nowrap">
-
-                <i class="fa-solid fa-users text-indigo-600 mr-1"></i> Tài Liệu Đóng Góp (Đã duyệt)
-
-              </button>
-
-              <button id="btn-doc-cat-my" onclick="switchDocCategory('my_docs', this)" class="doc-cat-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition whitespace-nowrap flex items-center gap-1.5">
-
-                <i class="fa-solid fa-folder-user text-emerald-600"></i>
-
-                <span>Tài Liệu Của Tôi</span>
-
-                <span id="my-docs-count-badge" class="hidden px-1.5 py-0.2 rounded-full bg-emerald-600 text-white text-[10px] font-bold">0</span>
-
-              </button>
-
-              <button id="btn-doc-cat-pending" onclick="switchDocCategory('pending', this)" class="doc-cat-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition whitespace-nowrap flex items-center gap-1.5">
-
-                <i class="fa-solid fa-hourglass-half text-amber-500"></i>
-
-                <span>Chờ Duyệt</span>
-
-                <span id="pending-docs-count-badge" class="hidden px-1.5 py-0.2 rounded-full bg-amber-500 text-white text-[10px] font-bold">0</span>
-
-              </button>
-
-            </div>
-
-            <!-- Upload / Contribute Button -->
-
-            <button onclick="openUploadDocModal('private')" class="py-2 px-3.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5 shadow-sm whitespace-nowrap self-start sm:self-auto">
-
-              <i class="fa-solid fa-cloud-arrow-up"></i>
-
-              <span>+ Tải Lên / Đóng Góp File</span>
-
-            </button>
-
-          </div>
-
-          <!-- Secondary Filters (Subject, Level & Search) -->
-
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-1">
-
-            <div class="flex items-center gap-1.5 flex-wrap">
-
-              <span class="text-xs font-bold text-slate-700 mr-1"><i class="fa-solid fa-filter text-blue-600 mr-1"></i> Môn:</span>
-
-              <button onclick="filterStudyDocSubject('all', this)" class="doc-subj-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-blue-600 text-white transition">Tất Cả</button>
-
-              <button onclick="filterStudyDocSubject('Toán', this)" class="doc-subj-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">Toán</button>
-
-              <button onclick="filterStudyDocSubject('Vật Lý', this)" class="doc-subj-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">Vật Lý</button>
-
-              <button onclick="filterStudyDocSubject('Hóa Học', this)" class="doc-subj-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">Hóa Học</button>
-
-              <button onclick="filterStudyDocSubject('Đại Học', this)" class="doc-subj-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">Đại Học</button>
-
-            </div>
-
-            <div class="flex items-center gap-2 flex-wrap">
-
-              <select id="doc-level-select" onchange="filterStudyDocLevel(this.value)" class="bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
-
-                <option value="all">Mọi cấp học (THCS, THPT, ĐH)</option>
-
-                <option value="THCS">Cấp 2 (THCS Lớp 6–9)</option>
-
-                <option value="THPT">Cấp 3 (THPT Lớp 10–12)</option>
-
-                <option value="Đại Học">Sinh viên Đại học</option>
-
-              </select>
-
-              <div class="relative">
-
-                <input type="text" id="doc-search-input" oninput="searchStudyDocs(this.value)" placeholder="Tìm tài liệu..." class="bg-slate-50 border border-slate-200 rounded-xl pl-8 pr-3 py-1.5 text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 w-36 sm:w-44"/>
-
-                <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-2 text-slate-400 text-xs"></i>
-
+            <div class="sim-lcd" aria-live="polite">
+              <div class="sim-lcd-top">
+                <span id="sim-lcd-mode">CHỜ LỆNH TEST</span>
+                <span id="sim-last-key">Phím vừa bấm: Chưa có</span>
               </div>
-
+              <div class="sim-lcd-screen" id="sim-lcd-screen">
+                CASIO fx-580VN X<br />
+                Bấm đúng thứ tự: SHIFT → 7 → ON
+              </div>
+              <div class="sim-lcd-hint" id="sim-lcd-hint">
+                Gợi ý: Bấm phím SHIFT trước (Bước 1/3)
+              </div>
             </div>
 
+            <div class="sim-progress-dots" aria-label="Tiến độ 3 bước">
+              <span class="step-dot" id="dot-1">1. SHIFT</span>
+              <span class="step-dot" id="dot-2">2. Phím 7</span>
+              <span class="step-dot" id="dot-3">3. ON</span>
+            </div>
+
+            <div class="sim-keypad" role="group" aria-label="Bàn phím mô phỏng Casio">
+              <button type="button" class="calc-key key-shift" data-key="SHIFT">
+                <span>SHIFT</span>
+                <small>Bước 1 / 5x Check ID</small>
+              </button>
+              <button type="button" class="calc-key key-num" data-key="7">
+                <span>7</span>
+                <small>Bước 2</small>
+              </button>
+              <button type="button" class="calc-key key-on" data-key="ON">
+                <span>ON</span>
+                <small>Bước 3</small>
+              </button>
+              <button type="button" class="calc-key key-num" data-key="9">
+                <span>9</span>
+                <small>Test LCD / ID</small>
+              </button>
+              <button type="button" class="calc-key key-menu" data-key="MENU">
+                <span>MENU</span>
+                <small>Test phím</small>
+              </button>
+              <button type="button" class="calc-key key-ac" data-key="AC">
+                <span>AC / Reset</span>
+                <small>Làm lại</small>
+              </button>
+            </div>
           </div>
 
-        </div>
+          <!-- Hướng dẫn đồng kiểm & check serial -->
+          <div class="test-guides">
+            <div class="guide-card">
+              <h3 class="guide-title">4 bước đồng kiểm khi nhận hàng</h3>
+              <ol class="guide-steps">
+                <li>
+                  <strong>Đối chiếu ngoại hình & tem Bitex:</strong> Kiểm tra màu máy, số tem Bitex và tình trạng nắp khớp đúng ảnh chụp riêng của mã máy bạn đặt.
+                </li>
+                <li>
+                  <strong>So khớp số serial khắc sau máy:</strong> Đọc dãy ký tự SN ở mặt sau máy và đối chiếu đúng với mã bạn đã chọn trong kho.
+                </li>
+                <li>
+                  <strong>Test màn hình & độ nảy phím:</strong> Bật máy bấm thử tất cả phím số, phím chức năng, đảm bảo màn hình sáng rõ, không mất nét, không liệt phím.
+                </li>
+                <li>
+                  <strong>Chạy Diagnostic kiểm tra máy thật:</strong> Thực hiện tổ hợp phím chính hãng dưới đây rồi mới thanh toán tiền COD cho shipper.
+                </li>
+              </ol>
+            </div>
 
-        <!-- Document Grid -->
-
-        <div id="study-docs-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-
-          <!-- Populated by app.js -->
-
-        </div>
-
-        <div class="p-3.5 bg-blue-50/70 border border-blue-200 rounded-2xl text-xs text-blue-900 flex items-center justify-between gap-3">
-
-          <div class="flex items-center gap-2">
-
-            <i class="fa-solid fa-circle-info text-blue-600 text-base shrink-0"></i>
-
-            <span>Tài liệu trong Thư viện Sách mẫu và Tài liệu đóng góp cộng đồng đều được chọn lọc kỹ càng, phục vụ mục đích học tập phi thương mại.</span>
-
-          </div>
-
-          <span class="text-[11px] font-bold text-blue-700 bg-white px-2.5 py-1 rounded-lg border border-blue-200 shrink-0">Mẫu đã duyệt</span>
-
-        </div>
-
-      </div>
-
-      <!-- ========================================== -->
-
-      <!-- TAB 2: BÀI TẬP ÔN TẬP BẤM MÁY & BÀI KIỂM TRA -->
-
-      <!-- ========================================== -->
-
-      <div id="study-tab-quiz" class="study-tab-content hidden space-y-6">
-
-        
-
-        <!-- Top Bento Header: Info & Timer & Controls -->
-
-        <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm transition">
-
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
-
-            <div class="space-y-1.5">
-
-              <div class="flex items-center gap-2 flex-wrap">
-
-                <span id="exam-badge-tag" class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-emerald-100 text-emerald-800">
-
-                  Bài kiểm tra mẫu
-
-                </span>
-
-                <span id="exam-subject-badge" class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-blue-50 text-blue-700 border border-blue-200">
-
-                  Môn Toán &amp; Kỹ Năng Casio
-
-                </span>
-
-                <span id="exam-grade-badge" class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-700">
-
-                  Lớp 10–12 • Ôn Tốt Nghiệp
-
-                </span>
-
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200 flex items-center gap-1">
-
-                  <i class="fa-solid fa-shuffle text-amber-600"></i> Xáo trộn câu &amp; đáp án
-
-                </span>
-
-              </div>
-
-              <h3 id="exam-title-text" class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-
-                Bài Kiểm Tra Kỹ Năng Bấm Máy Tính Casio &amp; Toán Trọng Tâm
-
-              </h3>
-
-              <p id="exam-desc-text" class="text-xs text-slate-500 leading-relaxed max-w-3xl">
-
-                Đề thi trắc nghiệm bấm máy giải nhanh fx-580VN X &amp; fx-880BTG. Mỗi lần bấm <strong>"Xáo trộn đề"</strong> hoặc <strong>"Làm lại"</strong>, cả thứ tự câu hỏi và thứ tự đáp án A/B/C/D sẽ tự động đảo vị trí ngẫu nhiên.
-
+            <div class="guide-card guide-card-accent">
+              <h3 class="guide-title">Cách check mã serial trực tiếp trên máy</h3>
+              <ol class="serial-sequence">
+                <li><span>1.</span> Shift + 7 + ON</li>
+                <li><span>2.</span> Bấm 9</li>
+                <li><span>3.</span> Bấm Shift 5 lần</li>
+                <li><span>4.</span> Bấm Menu</li>
+                <li><span>5.</span> Bấm AC</li>
+              </ol>
+              <p class="guide-note">
+                Mẹo: Bạn có thể bấm thử đúng chuỗi <strong>SHIFT → 7 → ON → 9 → SHIFT (5 lần) → MENU → AC</strong> ngay trên mô phỏng bên cạnh để làm quen trước.
               </p>
-
             </div>
-
-            <!-- Timer & Actions Group -->
-
-            <div class="flex flex-wrap items-center gap-2.5 shrink-0">
-
-              <!-- Live Timer Box -->
-
-              <div id="exam-timer-box" class="flex items-center gap-2.5 px-3.5 py-2.5 bg-slate-900 text-white rounded-2xl shadow-sm border border-slate-800">
-
-                <div class="w-8 h-8 rounded-xl bg-slate-800 text-amber-400 flex items-center justify-center text-sm">
-
-                  <i class="fa-solid fa-stopwatch animate-pulse"></i>
-
-                </div>
-
-                <div>
-
-                  <div class="text-[9px] uppercase tracking-wider text-slate-400 font-bold leading-none">Thời gian</div>
-
-                  <div id="exam-timer-display" class="text-base font-black font-mono tracking-wider text-amber-300">15:00</div>
-
-                </div>
-
-              </div>
-
-              <!-- Action Buttons -->
-
-              <button type="button" onclick="shuffleAndRestartExam()" class="px-3 py-2.5 bg-indigo-50 hover:bg-indigo-100 active:scale-95 text-indigo-700 border border-indigo-200 rounded-2xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm" title="Xáo trộn câu hỏi và vị trí đáp án A/B/C/D">
-
-                <i class="fa-solid fa-shuffle text-indigo-600"></i>
-
-                <span>Xáo Trộn Đề</span>
-
-              </button>
-
-              <button type="button" onclick="resetCurrentExamAnswers()" class="px-3 py-2.5 bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-700 rounded-2xl text-xs font-bold transition flex items-center gap-1.5" title="Xóa các đáp án đang chọn để làm lại đề này">
-
-                <i class="fa-solid fa-rotate-right"></i>
-
-                <span class="hidden sm:inline">Làm Lại</span>
-
-              </button>
-
-              <button type="button" onclick="openExamHistoryModal()" class="px-3 py-2.5 bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-700 rounded-2xl text-xs font-bold transition flex items-center gap-1.5" title="Xem lịch sử điểm thi các lần trước">
-
-                <i class="fa-solid fa-clock-rotate-left text-slate-600"></i>
-
-                <span class="hidden sm:inline">Lịch Sử</span>
-
-                <span id="exam-history-count-badge" class="px-1.5 py-0.2 rounded-full text-[10px] font-extrabold bg-blue-600 text-white">0</span>
-
-              </button>
-
-              <button type="button" id="exam-submit-btn" onclick="submitExam(false)" class="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white rounded-2xl text-xs font-black transition shadow-sm flex items-center gap-1.5">
-
-                <i class="fa-solid fa-check-double"></i>
-
-                <span>Nộp Bài</span>
-
-              </button>
-
-            </div>
-
           </div>
-
-          <!-- Progress & Fast Question Jump Bar -->
-
-          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-
-            <div class="flex items-center gap-3">
-
-              <span class="text-xs font-bold text-slate-700 flex items-center gap-1.5">
-
-                <i class="fa-solid fa-list-check text-blue-600"></i> Tiến độ:
-
-              </span>
-
-              <div class="w-32 sm:w-44 bg-slate-100 h-2 rounded-full overflow-hidden">
-
-                <div id="exam-progress-bar" class="bg-blue-600 h-full transition-all duration-300" style="width: 0%"></div>
-
-              </div>
-
-              <span id="exam-progress-text" class="text-xs font-bold text-blue-700">0/8 câu</span>
-
-            </div>
-
-            <!-- Quick Navigation Jump Badges -->
-
-            <div class="flex items-center gap-1.5 flex-wrap" id="exam-nav-pills">
-
-              <!-- Populated by app.js: 1, 2, 3, 4, 5, 6, 7, 8 -->
-
-            </div>
-
-          </div>
-
         </div>
-
-        <!-- Exam Result Banner (Hidden initially, shown upon submission) -->
-
-        <div id="exam-result-banner" class="hidden bg-white rounded-3xl p-5 sm:p-6 border border-emerald-200 shadow-sm transition-all">
-
-          <!-- Populated by renderExamResultBanner() -->
-
-        </div>
-
-        <!-- Exam Questions List -->
-
-        <div id="study-quiz-list" class="space-y-4">
-
-          <!-- Populated by app.js -->
-
-        </div>
-
-        <!-- Note footer -->
-
-        <div class="p-4 bg-amber-50/80 border border-amber-200 rounded-2xl text-xs text-amber-950 flex items-center justify-between gap-3">
-
-          <div class="flex items-center gap-2.5">
-
-            <i class="fa-solid fa-circle-question text-amber-600 text-lg shrink-0"></i>
-
-            <div>
-
-              <p class="font-bold">Đề kiểm tra lưu trong file <code class="bg-white/80 px-1 py-0.5 rounded border border-amber-300 font-mono text-[11px]">data/quiz.json</code></p>
-
-              <p class="text-[11px] text-amber-800 mt-0.5">Thầy cô / bạn quản trị chỉ cần thay đổi hoặc thêm câu hỏi vào file JSON mà không cần sửa code. Toàn bộ câu hỏi trên là <strong>câu mẫu thực tế</strong> về thao tác bấm máy tính Casio.</p>
-
-            </div>
-
-          </div>
-
-          <span class="text-[11px] font-bold text-amber-900 bg-white px-2.5 py-1 rounded-xl border border-amber-200 shrink-0">JSON Modifiable</span>
-
-        </div>
-
       </div>
-
-      <!-- ========================================== -->
-
-      <!-- TAB 3: LỊCH NHẮC NHỞ HỌC TẬP -->
-
-      <!-- ========================================== -->
-
-      <div id="study-tab-reminders" class="study-tab-content hidden space-y-6">
-
-        
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-
-          
-
-          <!-- Add Reminder Form (Bento Left) -->
-
-          <div class="lg:col-span-5 bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
-
-            <div>
-
-              <div class="flex items-center gap-2 mb-3">
-
-                <div class="w-8 h-8 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-sm font-bold">
-
-                  <i class="fa-solid fa-plus"></i>
-
-                </div>
-
-                <div>
-
-                  <h3 class="text-base font-extrabold text-slate-900">Thêm Lịch Nhắc Học Tập</h3>
-
-                  <p class="text-[11px] text-slate-500">Tự tạo lời nhắc cho bản thân, lưu trên máy bạn</p>
-
-                </div>
-
-              </div>
-
-              <form onsubmit="addStudyReminder(event)" class="space-y-3">
-
-                <div>
-
-                  <label class="block text-xs font-bold text-slate-700 mb-1">Nội dung việc cần học / ôn *</label>
-
-                  <input type="text" id="rem-title" required placeholder="Ví dụ: Luyện 1 đề Toán, ôn từ vựng Anh..." class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"/>
-
-                </div>
-
-                <div class="grid grid-cols-2 gap-2.5">
-
-                  <div>
-
-                    <label class="block text-xs font-bold text-slate-700 mb-1">Ngày nhắc</label>
-
-                    <input type="date" id="rem-date" required class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"/>
-
-                  </div>
-
-                  <div>
-
-                    <label class="block text-xs font-bold text-slate-700 mb-1">Giờ nhắc</label>
-
-                    <input type="time" id="rem-time" required class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"/>
-
-                  </div>
-
-                </div>
-
-                <div>
-
-                  <label class="block text-xs font-bold text-slate-700 mb-1">Chế độ lặp lại</label>
-
-                  <select id="rem-repeat" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 font-medium">
-
-                    <option value="none">Không lặp lại (Chỉ 1 lần)</option>
-
-                    <option value="daily">Lặp lại hàng ngày (Mỗi ngày nhắc 1 lần)</option>
-
-                    <option value="weekly">Lặp lại hàng tuần (Theo thứ này hàng tuần)</option>
-
-                  </select>
-
-                </div>
-
-                <button type="submit" class="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition shadow-sm flex items-center justify-center gap-1.5">
-
-                  <i class="fa-solid fa-calendar-plus"></i>
-
-                  <span>Lưu Lời Nhắc Học Tập</span>
-
-                </button>
-
-              </form>
-
-            </div>
-
-            <!-- Browser Notification Permission Box -->
-
-            <div class="mt-5 pt-4 border-t border-slate-100">
-
-              <div class="flex items-center justify-between mb-2">
-
-                <span class="text-xs font-bold text-slate-700 flex items-center gap-1.5">
-
-                  <i class="fa-solid fa-bell text-amber-500"></i> Thông báo trình duyệt:
-
-                </span>
-
-                <span id="notif-permission-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
-
-                  Đang kiểm tra...
-
-                </span>
-
-              </div>
-
-              <p class="text-[11px] text-slate-500 mb-2.5 leading-relaxed">
-
-                Chỉ gửi thông báo khi bạn tự nguyện cho phép. Tuyệt đối không làm phiền khi chưa được đồng ý.
-
-              </p>
-
-              <div class="flex items-center gap-2">
-
-                <button type="button" onclick="requestStudyNotificationPermission()" class="flex-1 py-1.5 px-2.5 bg-amber-500 hover:bg-amber-600 text-white rounded-xl text-[11px] font-bold transition flex items-center justify-center gap-1 shadow-sm">
-
-                  <i class="fa-solid fa-hand"></i>
-
-                  <span>Bật Thông Báo Trình Duyệt</span>
-
-                </button>
-
-                <button type="button" onclick="testStudyNotification()" class="py-1.5 px-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-[11px] font-semibold transition" title="Gửi thử 1 thông báo">
-
-                  Thử ngay
-
-                </button>
-
-              </div>
-
-            </div>
-
+    </section>
+
+    <!-- ĐẶT MÁY QUA MESSENGER -->
+    <section class="section" id="dat-may">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Không giỏ hàng • Không thanh toán online</span>
+            <h2 class="section-title">Đặt Máy Qua Messenger</h2>
+            <p class="section-subtitle">
+              Điền thông tin để tạo nội dung đặt máy kèm mã đơn riêng, sao chép 1 chạm và gửi trực tiếp cho Cơ qua Messenger Page Anh Ba Tự Nhiên.
+            </p>
           </div>
-
-          <!-- Reminders List (Bento Right) -->
-
-          <div class="lg:col-span-7 bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col">
-
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
-
-              <div>
-
-                <h3 class="text-base font-extrabold text-slate-900">Danh Sách Lời Nhắc</h3>
-
-                <span id="reminders-count-text" class="text-xs text-slate-500">0 lời nhắc sắp tới</span>
-
-              </div>
-
-              <button onclick="clearCompletedReminders()" class="text-xs text-slate-400 hover:text-slate-600 transition">
-
-                Dọn mục đã xong
-
-              </button>
-
-            </div>
-
-            <!-- List Container -->
-
-            <div id="study-reminders-list" class="space-y-2.5 flex-1 max-h-[460px] overflow-y-auto pr-1">
-
-              <!-- Populated by app.js -->
-
-            </div>
-
-          </div>
-
         </div>
 
-      </div>
-
-      <!-- ========================================== -->
-
-      <!-- TAB 4: ĐẾM NGÀY ĐẾN KÌ THI -->
-
-      <!-- ========================================== -->
-
-      <div id="study-tab-exams" class="study-tab-content hidden space-y-6">
-
-        
-
-        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4 pb-4 border-b border-slate-100">
-
-            <div>
-
-              <div class="flex items-center gap-2">
-
-                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800">
-
-                  Đồng Hồ Sĩ Tử
-
-                </span>
-
-                <span class="text-xs text-slate-500 font-medium">Đếm ngược thời gian thực từng giây</span>
-
+        <div class="order-grid">
+          <div class="order-card">
+            <form id="order-form" class="order-form" novalidate>
+              <div class="form-group">
+                <label for="machine-select" class="form-label">
+                  Máy cụ thể (nếu chọn từ kho)
+                </label>
+                <select id="machine-select" name="machine" class="form-control">
+                  <option value="">-- Chưa chọn máy cụ thể (tư vấn theo phân loại) --</option>
+                </select>
+                <small class="form-help" id="selected-machine-hint">
+                  Bạn có thể bấm nút "Đặt máy" ở từng thẻ kho máy để tự động điền mục này.
+                </small>
               </div>
 
-              <h3 class="text-lg font-extrabold text-slate-900 mt-1">Đếm Ngày Đến Các Kỳ Thi Quan Trọng</h3>
-
-              <p class="text-xs text-slate-500 mt-0.5">Tự thêm các mốc thi của trường, lớp hoặc kỳ thi quốc gia để tạo động lực học tập.</p>
-
-            </div>
-
-            <button onclick="toggleExamForm()" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-bold transition shadow-sm flex items-center gap-1.5 self-start sm:self-auto">
-
-              <i class="fa-solid fa-plus"></i>
-
-              <span>Thêm Kỳ Thi Mới</span>
-
-            </button>
-
-          </div>
-
-          <!-- Add Exam Form (Hidden by default, toggled via button) -->
-
-          <div id="add-exam-form-container" class="hidden mb-6 p-4 bg-slate-50 rounded-2xl border border-slate-200">
-
-            <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider mb-2.5">Nhập thông tin kỳ thi cần đếm ngược</h4>
-
-            <form onsubmit="addExamCountdown(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-
-              <div>
-
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Tên kỳ thi *</label>
-
-                <input type="text" id="exam-name-input" required placeholder="VD: Thi Tốt Nghiệp THPT, Thi Học Kỳ..." class="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500"/>
-
+              <div class="form-group">
+                <label for="category-select" class="form-label">
+                  Phân loại quan tâm <span class="required">*</span>
+                </label>
+                <select id="category-select" name="category" class="form-control" required>
+                  <option value="">-- Chọn phân loại máy --</option>
+                  <option value="2 tem Có nắp Đẹp">2 tem Có nắp Đẹp</option>
+                  <option value="2 tem Có nắp Trung Bình">2 tem Có nắp Trung Bình</option>
+                  <option value="2 tem Có nắp Xấu">2 tem Có nắp Xấu</option>
+                  <option value="2 tem Không nắp">2 tem Không nắp</option>
+                  <option value="1 tem Có nắp Trung Bình">1 tem Có nắp Trung Bình</option>
+                  <option value="0 tem Có nắp Trung Bình">0 tem Có nắp Trung Bình</option>
+                  <option value="0 tem Có nắp Xấu">0 tem Có nắp Xấu</option>
+                  <option value="Máy chờ xác nhận model">Máy chờ xác nhận model</option>
+                </select>
               </div>
 
-              <div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="budget-input" class="form-label">Mức giá quan tâm (~)</label>
+                  <input
+                    type="text"
+                    id="budget-input"
+                    name="budget"
+                    class="form-control"
+                    placeholder="VD: Khoảng 350k - 450k hoặc chờ Cơ báo"
+                    maxlength="80"
+                  />
+                </div>
 
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Ngày &amp; Giờ thi *</label>
-
-                <input type="datetime-local" id="exam-date-input" required class="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500"/>
-
+                <div class="form-group">
+                  <label for="phone-input" class="form-label">
+                    Số điện thoại của bạn <span class="required">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="phone-input"
+                    name="phone"
+                    class="form-control"
+                    placeholder="VD: 0912345678"
+                    inputmode="tel"
+                    required
+                  />
+                </div>
               </div>
 
-              <div class="flex items-end gap-2">
+              <div class="form-error is-hidden" id="order-form-error" role="alert"></div>
 
-                <button type="submit" class="flex-1 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-bold transition shadow-sm">
-
-                  Lưu Kì Thi
-
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary btn-lg btn-block">
+                  Gửi — Tạo mã đơn & Nội dung sao chép
                 </button>
-
-                <button type="button" onclick="toggleExamForm()" class="py-2 px-3 bg-slate-200 hover:bg-slate-300 text-slate-700 rounded-xl text-xs font-semibold transition">
-
-                  Hủy
-
-                </button>
-
               </div>
-
             </form>
 
-          </div>
-
-          <!-- Exam Countdowns Grid -->
-
-          <div id="study-exams-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-
-            <!-- Populated by app.js -->
-
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- ========================================== -->
-
-      <!-- TAB 5: TỰ NOTE NGÀY -->
-
-      <!-- ========================================== -->
-
-      <div id="study-tab-notes" class="study-tab-content hidden space-y-6">
-
-        
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-
-          
-
-          <!-- Add Note Form (Bento Left) -->
-
-          <div class="lg:col-span-5 bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
-
-            <div>
-
-              <div class="flex items-center gap-2 mb-3">
-
-                <div class="w-8 h-8 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center text-sm font-bold">
-
-                  <i class="fa-solid fa-pen-nib"></i>
-
-                </div>
-
+            <!-- Khung nội dung sao chép hiện ngay TRÊN FORM -->
+            <div class="order-result-box is-hidden" id="order-result-box" aria-live="polite">
+              <div class="order-result-header">
                 <div>
-
-                  <h3 class="text-base font-extrabold text-slate-900">Ghi Chú Học Tập Theo Ngày</h3>
-
-                  <p class="text-[11px] text-slate-500">Lưu lại bài học, mẹo thi cử, mục tiêu hàng ngày</p>
-
+                  <span class="order-result-badge">Đã lưu đơn trên máy của bạn</span>
+                  <h3 class="order-result-title">
+                    Mã đơn: <span id="generated-order-code">ABTN-...</span>
+                  </h3>
                 </div>
-
+                <span class="order-status-pill">Chờ Cơ báo giá</span>
               </div>
 
-              <form onsubmit="addDailyNote(event)" class="space-y-3">
+              <p class="order-result-desc">
+                Bước tiếp theo: Bấm <strong>Sao chép</strong> nội dung bên dưới, rồi bấm <strong>Mở Messenger</strong> và dán gửi cho Page Anh Ba Tự Nhiên.
+              </p>
 
-                <input type="hidden" id="note-edit-id" value=""/>
+              <textarea
+                id="order-copy-text"
+                class="order-copy-textarea"
+                rows="7"
+                readonly
+                aria-label="Nội dung tin nhắn đặt máy"
+              ></textarea>
 
-                
+              <div class="order-result-actions">
+                <button type="button" class="btn btn-primary" id="copy-order-btn">
+                  Sao chép
+                </button>
+                <a
+                  href="https://m.me/anh3tunhien"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-navy"
+                  id="open-messenger-btn"
+                >
+                  Mở Messenger
+                </a>
+              </div>
+            </div>
+          </div>
 
-                <div class="grid grid-cols-2 gap-2.5">
+          <aside class="order-side">
+            <div class="order-info-card">
+              <h3>Quy trình đặt máy minh bạch</h3>
+              <ul class="info-list">
+                <li>
+                  <strong>1. Không giỏ hàng, không thanh toán trước:</strong> Bạn chỉ gửi mã máy / phân loại quan tâm qua Messenger để Cơ kiểm tra máy còn hay đã chốt và báo giá chính xác.
+                </li>
+                <li>
+                  <strong>2. Gửi ảnh & video test theo yêu cầu:</strong> Cần soi kỹ góc cạnh hay màn hình máy có serial đó, Cơ quay clip thực tế gửi ngay trên Messenger.
+                </li>
+                <li>
+                  <strong>3. Ship COD đồng kiểm toàn quốc:</strong> Nhận hàng kiểm tra đúng serial, đúng tem nắp, test SHIFT + 7 + ON xong mới thanh toán.
+                </li>
+              </ul>
 
-                  <div>
+              <div class="selected-preview" id="selected-machine-preview">
+                <span class="selected-preview-label">Máy đang chọn trong form:</span>
+                <p id="selected-preview-text">Chưa chọn máy cụ thể — bạn có thể chọn ở danh sách hoặc từ Kho máy (#1 – #18).</p>
+              </div>
 
-                    <label class="block text-xs font-bold text-slate-700 mb-1">Ngày ghi chú *</label>
+              <div class="ebook-bonus-box">
+                <strong>Quà tặng kèm khi mua máy:</strong>
+                <p>Ebook 100 Mẹo Bấm Máy Casio THPT + Pin Maxell Nhật (nhận Ebook qua Messenger sau khi chốt đơn).</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-                    <input type="date" id="note-date" required class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-rose-500"/>
+    <!-- KHU TỰ HỌC MIỄN PHÍ -->
+    <section class="section section-alt" id="khu-tu-hoc">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Góc học tập cho 2k9 / 2k10 • Miễn phí 100%</span>
+            <h2 class="section-title">Khu Tự Học Miễn Phí</h2>
+            <p class="section-subtitle">
+              Dữ liệu học tập, bài tập, lịch nhắc và ghi chú chỉ lưu cục bộ (localStorage / IndexedDB) trên trình duyệt của bạn, <strong>không cần đăng nhập</strong>.
+            </p>
+          </div>
+          <div class="ebook-callout-pill">
+            Ebook 100 Mẹo Bấm Máy Casio THPT tặng kèm khi mua máy (nhận qua Messenger)
+          </div>
+        </div>
 
+        <div class="study-workspace">
+          <div class="study-tabs" role="tablist" aria-label="Các công cụ tự học">
+            <button type="button" class="study-tab is-active" role="tab" aria-selected="true" data-tab="tab-books">
+              Sách & Tài liệu
+            </button>
+            <button type="button" class="study-tab" role="tab" aria-selected="false" data-tab="tab-drills">
+              Bài tập bấm máy
+            </button>
+            <button type="button" class="study-tab" role="tab" aria-selected="false" data-tab="tab-reminder">
+              Nhắc giờ học
+            </button>
+            <button type="button" class="study-tab" role="tab" aria-selected="false" data-tab="tab-countdown">
+              Đếm ngược ngày thi
+            </button>
+            <button type="button" class="study-tab" role="tab" aria-selected="false" data-tab="tab-notes">
+              Ghi chú
+            </button>
+          </div>
+
+          <!-- TAB 1: SÁCH & TÀI LIỆU -->
+          <div class="study-panel is-active" id="tab-books" role="tabpanel">
+            <div class="books-grid" id="books-grid"></div>
+          </div>
+
+          <!-- TAB 2: BÀI TẬP BẤM MÁY -->
+          <div class="study-panel" id="tab-drills" role="tabpanel" hidden>
+            <div class="drills-header">
+              <div>
+                <h3>Luyện phản xạ bấm Casio fx-580VN X (Toán • Lý • Hóa)</h3>
+                <p>Chọn đáp án đúng hoặc xem tổ hợp phím giải nhanh dưới 30 giây.</p>
+              </div>
+              <div class="drills-score-box">
+                Điểm đã lưu: <strong id="drill-score">0 / 0</strong>
+                <button type="button" class="btn btn-sm btn-outline-navy" id="reset-drills-btn">Làm lại</button>
+              </div>
+            </div>
+            <div class="drills-list" id="drills-list"></div>
+          </div>
+
+          <!-- TAB 3: NHẮC GIỜ HỌC -->
+          <div class="study-panel" id="tab-reminder" role="tabpanel" hidden>
+            <div class="reminder-grid">
+              <div class="study-card">
+                <h3>Đồng hồ tập trung (Pomodoro)</h3>
+                <div class="timer-display" id="pomodoro-display">25:00</div>
+                <div class="timer-presets">
+                  <button type="button" class="filter-pill is-active" data-minutes="25">25 phút học</button>
+                  <button type="button" class="filter-pill" data-minutes="45">45 phút luyện đề</button>
+                  <button type="button" class="filter-pill" data-minutes="5">5 phút nghỉ</button>
+                </div>
+                <div class="timer-actions">
+                  <button type="button" class="btn btn-primary" id="pomodoro-start-btn">Bắt đầu</button>
+                  <button type="button" class="btn btn-outline-navy" id="pomodoro-reset-btn">Đặt lại</button>
+                </div>
+                <p class="study-hint" id="pomodoro-status">Chọn mốc thời gian rồi bấm Bắt đầu.</p>
+              </div>
+
+              <div class="study-card">
+                <h3>Lịch nhắc giờ học cá nhân</h3>
+                <form id="reminder-form" class="inline-study-form">
+                  <input
+                    type="time"
+                    id="reminder-time"
+                    class="form-control"
+                    value="19:30"
+                    required
+                    aria-label="Giờ nhắc học"
+                  />
+                  <input
+                    type="text"
+                    id="reminder-title"
+                    class="form-control"
+                    placeholder="VD: Ôn 20 câu bấm máy Tích phân"
+                    required
+                    maxlength="80"
+                  />
+                  <button type="submit" class="btn btn-primary">Thêm lịch</button>
+                </form>
+                <ul class="reminder-list" id="reminder-list"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 4: ĐẾM NGƯỢC NGÀY THI -->
+          <div class="study-panel" id="tab-countdown" role="tabpanel" hidden>
+            <div class="countdown-grid">
+              <div class="study-card countdown-hero-card">
+                <span class="section-kicker">Mục tiêu THPT Quốc Gia</span>
+                <h3 id="countdown-title-view">Kỳ thi Tốt nghiệp THPT</h3>
+                <div class="countdown-boxes" id="countdown-boxes">
+                  <div class="cd-box"><strong id="cd-days">0</strong><span>Ngày</span></div>
+                  <div class="cd-box"><strong id="cd-hours">0</strong><span>Giờ</span></div>
+                  <div class="cd-box"><strong id="cd-mins">0</strong><span>Phút</span></div>
+                  <div class="cd-box"><strong id="cd-secs">0</strong><span>Giây</span></div>
+                </div>
+                <p class="countdown-goal-text" id="countdown-goal-view">
+                  Mục tiêu: Giữ phong độ luyện đề mỗi ngày, không để mất điểm câu bấm máy!
+                </p>
+              </div>
+
+              <div class="study-card">
+                <h3>Tùy chỉnh ngày thi & mục tiêu của bạn</h3>
+                <form id="countdown-form" class="stacked-form">
+                  <div class="form-group">
+                    <label for="exam-name-input" class="form-label">Tên kỳ thi</label>
+                    <input type="text" id="exam-name-input" class="form-control" maxlength="70" />
                   </div>
+                  <div class="form-group">
+                    <label for="exam-date-input" class="form-label">Ngày thi dự kiến</label>
+                    <input type="date" id="exam-date-input" class="form-control" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="exam-goal-input" class="form-label">Lời nhắc mục tiêu</label>
+                    <input type="text" id="exam-goal-input" class="form-control" maxlength="120" />
+                  </div>
+                  <button type="submit" class="btn btn-primary">Lưu mục tiêu vào máy</button>
+                </form>
+              </div>
+            </div>
+          </div>
 
-                  <div>
-
-                    <label class="block text-xs font-bold text-slate-700 mb-1">Mức độ ưu tiên</label>
-
-                    <select id="note-priority" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-rose-500 font-medium">
-
-                      <option value="normal">Bình thường 📘</option>
-
-                      <option value="important">Quan trọng ⭐</option>
-
-                      <option value="urgent">Cần gấp 🔥</option>
-
+          <!-- TAB 5: GHI CHÚ -->
+          <div class="study-panel" id="tab-notes" role="tabpanel" hidden>
+            <div class="notes-grid">
+              <div class="study-card">
+                <h3>Thêm ghi chú công thức / mẹo bấm máy</h3>
+                <form id="note-form" class="stacked-form">
+                  <div class="form-group">
+                    <label for="note-subject" class="form-label">Môn học</label>
+                    <select id="note-subject" class="form-control">
+                      <option value="Toán">Toán</option>
+                      <option value="Vật Lý">Vật Lý</option>
+                      <option value="Hóa Học">Hóa Học</option>
+                      <option value="Mẹo Casio">Mẹo Casio</option>
                     </select>
-
                   </div>
+                  <div class="form-group">
+                    <label for="note-title" class="form-label">Tiêu đề ghi chú</label>
+                    <input
+                      type="text"
+                      id="note-title"
+                      class="form-control"
+                      placeholder="VD: Bấm MODE 9 giải nhanh hệ 3 ẩn"
+                      required
+                      maxlength="90"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="note-content" class="form-label">Nội dung chi tiết</label>
+                    <textarea
+                      id="note-content"
+                      class="form-control"
+                      rows="4"
+                      placeholder="Ghi lại tổ hợp phím hoặc công thức hay quên..."
+                      required
+                      maxlength="600"
+                    ></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Lưu ghi chú cục bộ</button>
+                </form>
+              </div>
 
+              <div class="study-card">
+                <div class="notes-list-head">
+                  <h3>Ghi chú đã lưu trên máy</h3>
+                  <span class="storage-pill" id="notes-storage-badge">IndexedDB / Local</span>
                 </div>
+                <div class="notes-list" id="notes-list"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <div>
+    <!-- HỎI ĐÁP + TRA CỨU ĐƠN -->
+    <section class="section" id="hoi-dap">
+      <div class="container">
+        <div class="faq-lookup-grid">
+          <!-- 5 FAQ -->
+          <div>
+            <span class="section-kicker">Giải đáp minh bạch trước khi đặt</span>
+            <h2 class="section-title">5 Câu Hỏi Thường Gặp</h2>
 
-                  <label class="block text-xs font-bold text-slate-700 mb-1">Tiêu đề ghi chú *</label>
-
-                  <input type="text" id="note-title" required placeholder="Ví dụ: Mục tiêu hôm nay, lỗi bấm Casio hay sai..." class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-rose-500"/>
-
+            <div class="faq-list" id="faq-list">
+              <details class="faq-item" open>
+                <summary class="faq-question">
+                  1. Máy cũ có được mang vào phòng thi THPT không?
+                </summary>
+                <div class="faq-answer">
+                  Được phép mang vào phòng thi THPT bình thường. Theo quy chế thi của Bộ GD&ĐT, dòng Casio fx-580VN X là máy tính bỏ túi thông dụng không có chức năng soạn thảo văn bản, không thẻ nhớ và không có chức năng thu phát tín hiệu nên hợp lệ trong mọi kỳ thi.
                 </div>
+              </details>
 
-                <div>
-
-                  <label class="block text-xs font-bold text-slate-700 mb-1">Nội dung chi tiết / Gạch đầu dòng</label>
-
-                  <textarea id="note-content" rows="4" placeholder="- Ôn lại cách bấm số phức liên hợp&#10;- Bấm phương trình bậc 3 cẩn thận dấu âm&#10;- Giải xong 2 đề trắc nghiệm Toán..." class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-rose-500"></textarea>
-
+              <details class="faq-item">
+                <summary class="faq-question">
+                  2. Pin dùng có lâu không, có sợ bị liệt phím hay mờ màn hình?
+                </summary>
+                <div class="faq-answer">
+                  Tất cả máy trước khi đăng kho đều được test kỹ độ nảy từng phím, độ nét màn hình và main zin Bitex. Khi giao máy, Cơ tặng kèm thêm Pin Maxell Nhật mới để bạn yên tâm dùng lâu dài suốt năm học và kỳ thi.
                 </div>
+              </details>
 
-                <div class="flex items-center gap-2">
-
-                  <button type="submit" id="note-submit-btn" class="flex-1 py-2.5 bg-rose-600 hover:bg-rose-700 text-white rounded-xl text-xs font-bold transition shadow-sm flex items-center justify-center gap-1.5">
-
-                    <i class="fa-solid fa-bookmark"></i>
-
-                    <span>Lưu Ghi Chú</span>
-
-                  </button>
-
-                  <button type="button" id="note-cancel-edit-btn" onclick="cancelEditNote()" class="hidden py-2.5 px-3 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-semibold transition">
-
-                    Hủy
-
-                  </button>
-
+              <details class="faq-item">
+                <summary class="faq-question">
+                  3. Bảo hành 1 đổi 1 trong 12 tháng và đồng kiểm COD hoạt động thế nào?
+                </summary>
+                <div class="faq-answer">
+                  Khi shipper giao hàng, bạn được quyền mở hộp kiểm tra ngoại hình, số tem, số serial khắc sau máy và bấm test SHIFT + 7 + ON trước khi trả tiền COD. Sau khi nhận, máy được bảo hành 1 đổi 1 trong 12 tháng theo đúng số serial nếu phát sinh lỗi phần cứng từ nhà sản xuất.
                 </div>
+              </details>
 
+              <details class="faq-item">
+                <summary class="faq-question">
+                  4. Thời gian nhận hàng và phí ship tính ra sao?
+                </summary>
+                <div class="faq-answer">
+                  Thời gian giao hàng toàn quốc thường từ 1 đến 4 ngày tùy khu vực nhận. Khi bạn nhắn mã đơn qua Messenger, Cơ sẽ báo rõ tổng phí ship và thời gian dự kiến trước khi gửi để bạn xác nhận.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary class="faq-question">
+                  5. Làm sao kiểm tra đúng máy thật và đúng số serial mình đã chọn?
+                </summary>
+                <div class="faq-answer">
+                  Mỗi chiếc trên web đều có ảnh chụp thật mặt trước/sau và mã SN riêng. Khi nhận hàng, bạn đối chiếu mã SN khắc ở mặt sau với đơn đặt, đồng thời thực hiện chuỗi check serial điện tử trực tiếp trên màn hình: <strong>Shift + 7 + ON → Bấm 9 → Bấm Shift 5 lần → Bấm Menu → Bấm AC</strong>.
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <!-- Tra cứu đơn -->
+          <aside class="lookup-column" id="tra-cuu">
+            <div class="lookup-card">
+              <span class="section-kicker">Kiểm tra lịch sử đơn trên máy</span>
+              <h2 class="lookup-title">Tra cứu đơn hàng</h2>
+              <p class="lookup-desc">
+                Nhập số điện thoại hoặc mã đơn (VD: <code>ABTN-...</code>) để kiểm tra đơn đã tạo trên trình duyệt này hoặc tạo nhanh tin nhắn tra cứu gửi Messenger.
+              </p>
+
+              <form id="lookup-form" class="lookup-form">
+                <input
+                  type="text"
+                  id="lookup-query"
+                  class="form-control"
+                  placeholder="Nhập SĐT hoặc mã đơn (VD: ABTN-...)"
+                  required
+                />
+                <button type="submit" class="btn btn-primary">Tra cứu</button>
               </form>
 
+              <div class="lookup-results" id="lookup-results" aria-live="polite"></div>
             </div>
-
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500">
-
-              <span><i class="fa-solid fa-lock text-emerald-600 mr-1"></i> Lưu trên thiết bị của bạn</span>
-
-              <button onclick="clearAllNotes()" class="text-slate-400 hover:text-rose-600 transition">Xóa tất cả</button>
-
-            </div>
-
-          </div>
-
-          <!-- Notes Timeline / List (Bento Right) -->
-
-          <div class="lg:col-span-7 bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col">
-
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
-
-              <div>
-
-                <h3 class="text-base font-extrabold text-slate-900">Sổ Tay Ghi Chú Học Tập</h3>
-
-                <span id="notes-count-text" class="text-xs text-slate-500">0 ghi chú đã lưu</span>
-
-              </div>
-
-              
-
-              <div class="relative">
-
-                <input type="text" id="note-filter-search" oninput="filterNotesBySearch(this.value)" placeholder="Tìm ghi chú..." class="bg-slate-50 border border-slate-200 rounded-xl pl-7 pr-2.5 py-1 text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-rose-500 w-32 sm:w-40"/>
-
-                <i class="fa-solid fa-magnifying-glass absolute left-2 top-2 text-slate-400 text-xs"></i>
-
-              </div>
-
-            </div>
-
-            <!-- Notes List Container -->
-
-            <div id="study-notes-list" class="space-y-3 flex-1 max-h-[460px] overflow-y-auto pr-1">
-
-              <!-- Populated by app.js -->
-
-            </div>
-
-          </div>
-
+          </aside>
         </div>
+      </div>
+    </section>
+  </main>
 
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-head">
+          <span class="brand-mark">ABTN</span>
+          <div>
+            <strong>ANH BA TỰ NHIÊN</strong>
+            <span>Máy Tính Casio Thật Từng Chiếc Có Serial</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Chuyên máy tính Casio cũ chính hãng, 100% Main Zin Bitex, ảnh thật từng chiếc có số serial riêng. Bảo hành 1 đổi 1 trong 12 tháng, đồng kiểm COD toàn quốc.
+        </p>
       </div>
 
-      <!-- ========================================== -->
-      <!-- TAB 6: BẢNG XẾP HẠNG GÓP CÔNG XÂY DỰNG -->
-      <!-- ========================================== -->
-      <div id="study-tab-leaderboard" class="study-tab-content hidden space-y-6">
-        
-        <!-- Header Bento Box -->
-        <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm transition">
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
-            <div class="space-y-1.5">
-              <div class="flex items-center gap-2 flex-wrap">
-                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-amber-100 text-amber-800">
-                  <i class="fa-solid fa-trophy text-amber-600 mr-1"></i> Bảng Vinh Danh
-                </span>
-                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-blue-50 text-blue-700 border border-blue-200">
-                  Góp Công Xây Dựng
-                </span>
-                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-700">
-                  Tích Điểm Tự Động Trên Máy
-                </span>
-              </div>
-              <h3 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                Bảng Xếp Hạng Những Người Góp Công Xây Dựng
-              </h3>
-              <p class="text-xs text-slate-500 leading-relaxed max-w-3xl">
-                Tôn vinh các bạn học sinh, sinh viên tích cực đóng góp tài liệu, chăm chỉ tải tài liệu ôn tập và hoàn thành các bài kiểm tra bấm máy Casio trên web.
-              </p>
-            </div>
-
-            <!-- Sub Navigation Tabs for Leaderboard -->
-            <div class="flex items-center gap-2 bg-slate-100 p-1.5 rounded-2xl shrink-0">
-              <button type="button" id="btn-lb-tab-community" onclick="switchLeaderboardView('community', this)" class="lb-subtab-btn px-3 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 bg-white text-slate-900 shadow-sm">
-                <i class="fa-solid fa-users text-blue-600"></i>
-                <span>Cộng Đồng (Mẫu)</span>
-              </button>
-              <button type="button" id="btn-lb-tab-my" onclick="switchLeaderboardView('my-stats', this)" class="lb-subtab-btn px-3 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 text-slate-600 hover:text-slate-900">
-                <i class="fa-solid fa-user-graduate text-emerald-600"></i>
-                <span>Điểm Của Tôi</span>
-              </button>
-              <button type="button" id="btn-lb-tab-rules" onclick="switchLeaderboardView('rules', this)" class="lb-subtab-btn px-3 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 text-slate-600 hover:text-slate-900">
-                <i class="fa-solid fa-scale-balanced text-amber-600"></i>
-                <span class="hidden sm:inline">Cách Tính Điểm</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Rules Summary Banner -->
-          <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <div class="p-3 bg-amber-50/70 border border-amber-200/80 rounded-2xl flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center text-base shrink-0 shadow-sm">
-                <i class="fa-solid fa-file-circle-plus"></i>
-              </div>
-              <div>
-                <div class="text-[11px] font-bold text-slate-500 uppercase">Đóng góp tài liệu</div>
-                <div class="text-sm font-black text-amber-900">+50 điểm <span class="text-[10px] font-normal text-amber-700">/tài liệu</span></div>
-              </div>
-            </div>
-
-            <div class="p-3 bg-blue-50/70 border border-blue-200/80 rounded-2xl flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center text-base shrink-0 shadow-sm">
-                <i class="fa-solid fa-cloud-arrow-down"></i>
-              </div>
-              <div>
-                <div class="text-[11px] font-bold text-slate-500 uppercase">Tải tài liệu về ôn</div>
-                <div class="text-sm font-black text-blue-900">+5 điểm <span class="text-[10px] font-normal text-blue-700">/lượt tải</span></div>
-              </div>
-            </div>
-
-            <div class="p-3 bg-emerald-50/70 border border-emerald-200/80 rounded-2xl flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-base shrink-0 shadow-sm">
-                <i class="fa-solid fa-clipboard-check"></i>
-              </div>
-              <div>
-                <div class="text-[11px] font-bold text-slate-500 uppercase">Làm bài kiểm tra</div>
-                <div class="text-sm font-black text-emerald-900">+10đ + Điểm bài <span class="text-[10px] font-normal text-emerald-700">(tối đa +20đ)</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Technical Limit & Submission Instruction Alert -->
-        <div class="p-4 bg-slate-900 text-white rounded-3xl shadow-sm border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div class="flex items-start gap-3">
-            <div class="w-9 h-9 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center text-base font-black shrink-0 mt-0.5">
-              <i class="fa-solid fa-lightbulb"></i>
-            </div>
-            <div>
-              <h4 class="text-xs font-black uppercase tracking-wider text-amber-300">Lưu ý kỹ thuật về Bảng Xếp Hạng</h4>
-              <p class="text-xs text-slate-300 leading-relaxed mt-1">
-                Web đang hoạt động dạng tĩnh trên GitHub Pages, không có tài khoản đăng nhập và không có server riêng. Điểm số của bạn được <strong>tự động tích lũy và lưu an toàn trên máy bạn</strong> (localStorage). Khi muốn lên <strong>Bảng Vinh Danh Cộng Đồng chính thức</strong>, hãy gửi tên và ảnh chụp điểm của bạn về shop qua Messenger Page Anh Ba Tự Nhiên hoặc Zalo để shop duyệt nhé!
-              </p>
-            </div>
-          </div>
-
-          <a href="https://m.me/anh3tunhien" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 bg-white hover:bg-slate-100 text-slate-900 font-extrabold text-xs rounded-2xl transition flex items-center justify-center gap-2 shrink-0 shadow-sm active:scale-95">
-            <i class="fa-brands fa-facebook-messenger text-base"></i>
-            <span>Gửi Duyệt Qua Messenger</span>
-          </a>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- VIEW 1: BẢNG XẾP HẠNG CỘNG ĐỒNG (MẪU) -->
-        <!-- ========================================== -->
-        <div id="lb-view-community" class="lb-view-section space-y-6">
-          
-          <!-- Top 3 Podium (Top 1, 2, 3 Bento Grid) -->
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-5" id="lb-podium-container">
-            <!-- Populated by app.js -->
-          </div>
-
-          <!-- Rest of Leaderboard Table (Ranks 4+) -->
-          <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm">
-            <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-100">
-              <div class="flex items-center gap-2">
-                <i class="fa-solid fa-list-ol text-blue-600 text-sm"></i>
-                <h4 class="text-sm font-extrabold text-slate-900">Danh Sách Xếp Hạng Cộng Đồng (Mẫu)</h4>
-              </div>
-              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
-                Đọc từ data/leaderboard.json
-              </span>
-            </div>
-
-            <div class="overflow-x-auto">
-              <table class="w-full text-left text-xs">
-                <thead>
-                  <tr class="text-[11px] font-extrabold text-slate-400 uppercase tracking-wider border-b border-slate-100">
-                    <th class="pb-3 pl-2">Hạng</th>
-                    <th class="pb-3">Thành viên</th>
-                    <th class="pb-3 text-center">Tài liệu nộp</th>
-                    <th class="pb-3 text-center">Lượt tải</th>
-                    <th class="pb-3 text-center">Bài đã làm</th>
-                    <th class="pb-3 text-right pr-2">Tổng điểm</th>
-                  </tr>
-                </thead>
-                <tbody id="lb-community-table-body" class="divide-y divide-slate-100 font-medium">
-                  <!-- Populated by app.js -->
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- VIEW 2: THÀNH TÍCH CỦA TÔI (LOCALSTORAGE) -->
-        <!-- ========================================== -->
-        <div id="lb-view-my-stats" class="lb-view-section hidden space-y-6">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-            
-            <!-- Left: Profile Card & Summary -->
-            <div class="lg:col-span-5 bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-4">
-                  <div class="flex items-center gap-3">
-                    <div class="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-xl shadow-md">
-                      <i class="fa-solid fa-user-graduate"></i>
-                    </div>
-                    <div>
-                      <div class="flex items-center gap-1.5">
-                        <h4 id="my-profile-name" class="text-base font-black text-slate-900">Học sinh chăm chỉ</h4>
-                        <button type="button" onclick="editMyProfileName()" class="text-slate-400 hover:text-blue-600 text-xs transition" title="Đổi tên biệt danh">
-                          <i class="fa-solid fa-pen-to-square"></i>
-                        </button>
-                      </div>
-                      <span id="my-rank-badge" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800">
-                        Học Viên Khởi Động
-                      </span>
-                    </div>
-                  </div>
-
-                  <button type="button" onclick="resetMyPointsData()" class="text-[11px] font-bold text-rose-500 hover:text-rose-700 hover:underline" title="Đặt lại điểm số trên máy">
-                    Đặt lại
-                  </button>
-                </div>
-
-                <!-- Big Score Showcase -->
-                <div class="p-5 bg-gradient-to-br from-blue-600 to-indigo-700 text-white rounded-2xl shadow-sm text-center my-4">
-                  <span class="text-[10px] uppercase font-bold tracking-wider text-blue-200">Tổng điểm tích lũy của bạn</span>
-                  <div class="text-4xl sm:text-5xl font-black mt-1 tracking-tight">
-                    <span id="my-total-points-display">0</span>
-                    <span class="text-sm font-bold text-blue-200 ml-1">điểm</span>
-                  </div>
-                  <p class="text-[11px] text-blue-100 mt-1" id="my-next-rank-text">Cần thêm 30 điểm để lên cấp Chăm Chỉ</p>
-                </div>
-
-                <!-- 3 Stats Counters -->
-                <div class="grid grid-cols-3 gap-2.5 text-center mt-3">
-                  <div class="p-3 bg-slate-50 rounded-2xl border border-slate-100">
-                    <div class="text-lg font-black text-amber-600" id="my-stat-contributed">0</div>
-                    <div class="text-[10px] text-slate-500 font-bold mt-0.5">Tài liệu nộp</div>
-                  </div>
-                  <div class="p-3 bg-slate-50 rounded-2xl border border-slate-100">
-                    <div class="text-lg font-black text-blue-600" id="my-stat-downloaded">0</div>
-                    <div class="text-[10px] text-slate-500 font-bold mt-0.5">Lượt tải về</div>
-                  </div>
-                  <div class="p-3 bg-slate-50 rounded-2xl border border-slate-100">
-                    <div class="text-lg font-black text-emerald-600" id="my-stat-exams">0</div>
-                    <div class="text-[10px] text-slate-500 font-bold mt-0.5">Bài đã làm</div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Quick action to share/submit to shop -->
-              <div class="mt-5 pt-4 border-t border-slate-100">
-                <button type="button" onclick="submitMyScoreToShopModal()" class="w-full py-2.5 bg-amber-500 hover:bg-amber-600 text-white rounded-xl text-xs font-bold transition shadow-sm flex items-center justify-center gap-1.5 active:scale-95">
-                  <i class="fa-solid fa-paper-plane"></i>
-                  <span>Gửi Điểm Này Lên Bảng Cộng Đồng</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Right: Points History List -->
-            <div class="lg:col-span-7 bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
-                  <div class="flex items-center gap-2">
-                    <div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-xs">
-                      <i class="fa-solid fa-clock-rotate-left"></i>
-                    </div>
-                    <h4 class="text-sm font-extrabold text-slate-900">Lịch Sử Nhận Điểm Trên Máy</h4>
-                  </div>
-                  <span class="text-[11px] text-slate-400" id="my-history-count-text">0 hoạt động</span>
-                </div>
-
-                <div id="my-points-history-list" class="space-y-2.5 max-h-[380px] overflow-y-auto pr-1">
-                  <!-- Populated by app.js -->
-                </div>
-              </div>
-
-              <div class="p-3 bg-blue-50/70 border border-blue-200 rounded-xl text-[11px] text-blue-900 mt-4 flex items-center gap-2">
-                <i class="fa-solid fa-circle-info text-blue-600 shrink-0"></i>
-                <span>Tất cả dữ liệu điểm trên được tính và lưu 100% trong trình duyệt máy bạn (localStorage), không lo mất khi tải lại trang!</span>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- VIEW 3: QUY CHẾ TÍNH ĐIỂM CHI TIẾT -->
-        <!-- ========================================== -->
-        <div id="lb-view-rules" class="lb-view-section hidden space-y-6">
-          <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm">
-            <div class="flex items-center gap-2.5 pb-4 mb-4 border-b border-slate-100">
-              <div class="w-9 h-9 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-sm font-black">
-                <i class="fa-solid fa-scale-balanced"></i>
-              </div>
-              <div>
-                <h4 class="text-base font-black text-slate-900">Quy Chế Tính Điểm &amp; Danh Hiệu</h4>
-                <p class="text-xs text-slate-500">Thang điểm đề xuất để Cơ duyệt • Áp dụng minh bạch cho mọi học sinh</p>
-              </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-              <!-- Rule 1 -->
-              <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200/80">
-                <div class="flex items-center gap-2 font-bold text-slate-900 text-sm mb-2">
-                  <span class="w-6 h-6 rounded-lg bg-amber-500 text-white flex items-center justify-center text-xs">1</span>
-                  <span>Đóng Góp Tài Liệu</span>
-                </div>
-                <div class="text-2xl font-black text-amber-600 mb-1">+50 Điểm</div>
-                <p class="text-xs text-slate-600 leading-relaxed">
-                  Khi bạn điền form đóng góp tài liệu học tập, sách tóm tắt công thức hoặc đề thi tự giải hữu ích gửi về cho cộng đồng.
-                </p>
-              </div>
-
-              <!-- Rule 2 -->
-              <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200/80">
-                <div class="flex items-center gap-2 font-bold text-slate-900 text-sm mb-2">
-                  <span class="w-6 h-6 rounded-lg bg-blue-600 text-white flex items-center justify-center text-xs">2</span>
-                  <span>Tải Tài Liệu Về Ôn</span>
-                </div>
-                <div class="text-2xl font-black text-blue-600 mb-1">+5 Điểm</div>
-                <p class="text-xs text-slate-600 leading-relaxed">
-                  Mỗi lần bạn tải tài liệu hoặc xem tài liệu học tập trong thư viện về máy để học. Áp dụng giới hạn tần suất để chống spam liên tục.
-                </p>
-              </div>
-
-              <!-- Rule 3 -->
-              <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200/80">
-                <div class="flex items-center gap-2 font-bold text-slate-900 text-sm mb-2">
-                  <span class="w-6 h-6 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-xs">3</span>
-                  <span>Làm Bài Kiểm Tra</span>
-                </div>
-                <div class="text-2xl font-black text-emerald-600 mb-1">+10đ + Điểm bài</div>
-                <p class="text-xs text-slate-600 leading-relaxed">
-                  Hoàn thành 1 bài kiểm tra Casio nhận +10 điểm cơ bản, cộng thêm số điểm đạt được (tối đa +10 điểm nữa = +20 điểm/lần). Làm lại vẫn tính điểm.
-                </p>
-              </div>
-            </div>
-
-            <!-- Rank Hierarchy -->
-            <h5 class="text-xs font-black uppercase tracking-wider text-slate-400 mb-3">Hệ Thống Huy Hiệu &amp; Danh Hiệu Học Sinh</h5>
-            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
-              <div class="p-3 bg-slate-50 rounded-xl text-center border border-slate-200">
-                <div class="text-xs font-extrabold text-slate-700">Học Viên Khởi Động</div>
-                <div class="text-[11px] text-slate-500 mt-0.5">0 – 29 điểm</div>
-              </div>
-              <div class="p-3 bg-blue-50 rounded-xl text-center border border-blue-200">
-                <div class="text-xs font-extrabold text-blue-800">Học Sinh Chăm Chỉ</div>
-                <div class="text-[11px] text-blue-600 mt-0.5">30 – 99 điểm</div>
-              </div>
-              <div class="p-3 bg-emerald-50 rounded-xl text-center border border-emerald-200">
-                <div class="text-xs font-extrabold text-emerald-800">Chiến Binh Casio</div>
-                <div class="text-[11px] text-emerald-600 mt-0.5">100 – 249 điểm</div>
-              </div>
-              <div class="p-3 bg-purple-50 rounded-xl text-center border border-purple-200">
-                <div class="text-xs font-extrabold text-purple-800">Cao Thủ Bấm Máy</div>
-                <div class="text-[11px] text-purple-600 mt-0.5">250 – 499 điểm</div>
-              </div>
-              <div class="p-3 bg-amber-50 rounded-xl text-center border border-amber-200">
-                <div class="text-xs font-extrabold text-amber-800">Đại Kiện Tướng</div>
-                <div class="text-[11px] text-amber-600 mt-0.5">500+ điểm</div>
-              </div>
-            </div>
-
-            <div class="mt-4 p-3 bg-amber-50/80 border border-amber-200 rounded-xl text-xs text-amber-950 flex items-center justify-between gap-3">
-              <span class="flex items-center gap-1.5">
-                <i class="fa-solid fa-triangle-exclamation text-amber-600"></i>
-                <span>Ghi chú: Toàn bộ quy chế trên là <strong>thang điểm đề xuất để Cơ duyệt</strong> và có thể được điều chỉnh cho phù hợp thực tế.</span>
-              </span>
-              <span class="text-[10px] font-bold text-amber-900 bg-white px-2 py-0.5 rounded border border-amber-200 shrink-0">Đề xuất</span>
-            </div>
-          </div>
-        </div>
-
+      <div class="footer-col">
+        <h3>Điều hướng nhanh</h3>
+        <ul class="footer-links">
+          <li><a href="#kho-may">Kho máy thật (18 chiếc)</a></li>
+          <li><a href="#phong-test">Phòng test SHIFT + 7 + ON</a></li>
+          <li><a href="#dat-may">Đặt máy qua Messenger</a></li>
+          <li><a href="#khu-tu-hoc">Khu tự học miễn phí</a></li>
+          <li><a href="#hoi-dap">Hỏi đáp & Tra cứu đơn</a></li>
+        </ul>
       </div>
 
+      <div class="footer-col">
+        <h3>Kênh liên hệ chính thức</h3>
+        <ul class="footer-links">
+          <li>
+            <a href="https://m.me/anh3tunhien" target="_blank" rel="noopener noreferrer">
+              Messenger Page Anh Ba Tự Nhiên (m.me/anh3tunhien)
+            </a>
+          </li>
+          <li>
+            <a href="https://facebook.com/anh3tunhien" target="_blank" rel="noopener noreferrer">
+              Facebook: facebook.com/anh3tunhien
+            </a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/@anh3tunhien" target="_blank" rel="noopener noreferrer">
+              TikTok: @anh3tunhien
+            </a>
+          </li>
+        </ul>
+      </div>
     </div>
 
-  </section>
-
-  <!-- DOCUMENT PREVIEW MODAL -->
-
-  <div id="doc-preview-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-
-    <div class="bg-white rounded-3xl max-w-lg w-full p-6 relative shadow-2xl max-h-[90vh] overflow-y-auto">
-
-      <button onclick="closeDocPreview()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-lg">
-
-        <i class="fa-solid fa-xmark"></i>
-
-      </button>
-
-      <div id="doc-preview-content"></div>
-
+    <div class="container footer-bottom">
+      <p>© 2026 Anh Ba Tự Nhiên • Kênh chốt đơn và tư vấn duy nhất: Messenger m.me/anh3tunhien</p>
+      <p>Không giỏ hàng • Không mã giảm giá • Không thanh toán online</p>
     </div>
-
-  </div>
-
-  <!-- TIKTOK & FACEBOOK COMMUNITY + STUDENT REVIEWS -->
-
-  <section id="tiktok-section" class="py-14 bg-white">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      
-
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
-
-        <div>
-
-          <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Cộng Đồng Mạng Xã Hội</span>
-
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
-
-            Video Thực Tế &amp; Phản Hồi Từ Học Sinh
-
-          </h2>
-
-          <p class="text-slate-600 text-sm mt-1">
-
-            Xem clip bóc máy, test phím và mẹo thi cử hàng ngày tại kênh chính chủ của Anh Ba.
-
-          </p>
-
-        </div>
-
-        <div class="flex items-center gap-2.5">
-
-          <a href="https://www.tiktok.com/@anh3tunhien" target="_blank" class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5">
-
-            <i class="fa-brands fa-tiktok"></i> @anh3tunhien
-
-          </a>
-
-          <a href="https://www.facebook.com/anh3tunhien/" target="_blank" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5">
-
-            <i class="fa-brands fa-facebook"></i> Fanpage
-
-          </a>
-
-        </div>
-
-      </div>
-
-      <!-- TikTok Video Cards -->
-
-      <div class="grid grid-cols-2 gap-4 mb-12 max-w-2xl">
-
-        <a href="https://www.tiktok.com/@anh3tunhien" target="_blank" class="group rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 relative aspect-[9/13]">
-
-          <img src="assets/images/machines/sn-000C008A8DFC-truoc.jpg" alt="TikTok 1" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500"/>
-
-          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
-
-          <span class="absolute top-3 left-3 bg-black/70 text-white text-[10px] font-bold px-2.5 py-1 rounded-full"><i class="fa-brands fa-tiktok mr-1"></i>@anh3tunhien</span>
-
-          <div class="absolute inset-0 flex items-center justify-center">
-
-            <span class="w-11 h-11 rounded-full bg-white/25 backdrop-blur flex items-center justify-center text-white group-hover:scale-110 transition"><i class="fa-solid fa-play ml-0.5"></i></span>
-
-          </div>
-
-          <div class="absolute bottom-3 inset-x-3 text-white text-xs">
-
-            <div class="font-bold line-clamp-2">Cảnh báo 3 dấu hiệu Casio 580 giả: Đừng để mất điểm phòng thi!</div>
-
-            <div class="text-[10px] text-slate-300 mt-1.5 flex justify-between"><span>342K xem</span><span>❤️ 28.4K</span></div>
-
-          </div>
-
-        </a>
-
-        <a href="https://www.tiktok.com/@anh3tunhien" target="_blank" class="group rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 relative aspect-[9/13]">
-
-          <img src="assets/images/machines/sn-000A009D5BFC-truoc.jpg" alt="TikTok 3" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500"/>
-
-          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
-
-          <span class="absolute top-3 left-3 bg-black/70 text-white text-[10px] font-bold px-2.5 py-1 rounded-full"><i class="fa-brands fa-tiktok mr-1"></i>@anh3tunhien</span>
-
-          <div class="absolute inset-0 flex items-center justify-center">
-
-            <span class="w-11 h-11 rounded-full bg-white/25 backdrop-blur flex items-center justify-center text-white group-hover:scale-110 transition"><i class="fa-solid fa-play ml-0.5"></i></span>
-
-          </div>
-
-          <div class="absolute bottom-3 inset-x-3 text-white text-xs">
-
-            <div class="font-bold line-clamp-2">Quy trình vệ sinh, thay pin Maxell &amp; test 40 bước tại kho Anh Ba</div>
-
-            <div class="text-[10px] text-slate-300 mt-1.5 flex justify-between"><span>185K xem</span><span>❤️ 15.6K</span></div>
-
-          </div>
-
-        </a>
-
-      </div>
-
-          </div>
-
-  </section>
-
-  <!-- ORDER LOOKUP & FAQ SECTION -->
-
-  <section id="lookup-section" class="py-14 bg-slate-50 border-t border-slate-200">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-
-        
-
-        <!-- Left: Order & Warranty Lookup -->
-
-        <div class="lg:col-span-5 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
-
-          <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">Minh Bạch Sau Bán Hàng</span>
-
-          <h3 class="text-xl font-extrabold text-slate-900 mt-1">Tra Cứu Đơn Hàng &amp; Bảo Hành</h3>
-
-          <p class="text-xs text-slate-500 mt-1 mb-4">
-
-            Nhập Số điện thoại đặt hàng hoặc Mã đơn (VD: <code class="font-mono bg-slate-100 px-1 rounded">ABTN-...</code>) để kiểm tra tình trạng giao hàng &amp; thời hạn bảo hành.
-
-          </p>
-
-          <form onsubmit="lookupOrder(event)" class="flex gap-2">
-
-            <input 
-
-              type="text" 
-
-              id="lookup-input"
-
-              placeholder="Nhập SĐT hoặc Mã đơn hàng..." 
-
-              required
-
-              class="flex-1 px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
-
-            />
-
-            <button type="submit" class="px-4 py-2.5 bg-slate-900 hover:bg-blue-600 text-white text-xs font-bold rounded-xl transition shrink-0">
-
-              Tra Cứu
-
-            </button>
-
-          </form>
-
-          <div id="lookup-result" class="mt-4"></div>
-
-        </div>
-
-        <!-- Right: Clean FAQ Accordion -->
-
-        <div id="warranty-section" class="lg:col-span-7 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
-
-          <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Hỏi Đáp Nhanh</span>
-
-          <h3 class="text-xl font-extrabold text-slate-900 mt-1 mb-4">Câu Hỏi Học Sinh Thường Gặp</h3>
-
-          <div class="divide-y divide-slate-100 text-xs">
-
-            <details class="py-3 group" open>
-
-              <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between list-none">
-
-                <span>1. Máy tính Casio cũ tại shop có được mang vào phòng thi THPT không?</span>
-
-                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
-
-              </summary>
-
-              <p class="text-slate-600 mt-2 leading-relaxed">
-
-                100% được phép. Tất cả các dòng máy fx-570ES Plus, fx-570VN Plus, fx-580VN X và fx-880BTG đều nằm trong danh mục máy tính cầm tay không có chức năng soạn thảo văn bản được Bộ GD&amp;ĐT cho phép mang vào phòng thi.
-
-              </p>
-
-            </details>
-
-            <details class="py-3 group">
-
-              <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between list-none">
-
-                <span>2. Máy cũ dùng có nhanh hết pin hoặc bị liệt phím giữa chừng không?</span>
-
-                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
-
-              </summary>
-
-              <p class="text-slate-600 mt-2 leading-relaxed">
-
-                Toàn bộ máy trước khi gửi đều được vệ sinh vỉ mạch, kiểm tra độ nảy từng phím và thay sẵn pin Maxell Made in Japan mới 100%, sử dụng ổn định liên tục 1.5 – 2 năm. Ngoài ra bạn có gói bảo hành 1 đổi 1 trong 6–12 tháng nên hoàn toàn an tâm.
-
-              </p>
-
-            </details>
-
-            <details class="py-3 group">
-
-              <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between list-none">
-
-                <span>3. Chính sách bảo hành 1 đổi 1 và đồng kiểm hoạt động thế nào?</span>
-
-                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
-
-              </summary>
-
-              <p class="text-slate-600 mt-2 leading-relaxed">
-
-                Khi nhận hàng, bạn được mở hộp bật máy, bấm SHIFT + 7 + ON test màn hình và từng phím rồi mới thanh toán tiền. Trong thời gian bảo hành (6–12 tháng), nếu máy gặp lỗi phần cứng từ nhà sản xuất, Anh Ba hỗ trợ đổi ngay máy khác tận nơi.
-
-              </p>
-
-            </details>
-
-            <details class="py-3 group">
-
-              <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between list-none">
-
-                <span>4. Đặt hàng bao lâu thì nhận được? Phí ship bao nhiêu?</span>
-
-                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
-
-              </summary>
-
-              <p class="text-slate-600 mt-2 leading-relaxed">
-
-                Nội thành Hà Nội &amp; TP.HCM giao trong ngày hoặc 24h; các tỉnh thành khác 2–3 ngày. Đơn hàng đặt trực tiếp trên website đang được hỗ trợ Miễn Phí Vận Chuyển toàn quốc.
-
-              </p>
-
-            </details>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- CLEAN FOOTER -->
-
-  <footer class="bg-slate-900 text-slate-400 text-xs py-12 border-t border-slate-800">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      
-
-      <!-- Chính Sách Bán Hàng Nhắc Lại -->
-
-      <div class="mb-8 p-4 rounded-2xl bg-slate-800/80 border border-slate-700/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
-
-        <div class="flex items-center gap-2 text-amber-400 font-bold uppercase tracking-wider text-xs">
-
-          <i class="fa-solid fa-shield-heart text-base"></i> Chính Sách Bán Hàng:
-
-        </div>
-
-        <div class="text-white font-extrabold text-xs sm:text-sm tracking-wide">
-
-          Ship COD không cọc — Kiểm tra trước khi thanh toán — Bao test
-
-        </div>
-
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
-
-        
-
-        <div class="space-y-3">
-
-          <div class="flex items-center gap-2">
-
-            <div class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center">
-
-              <i class="fa-solid fa-calculator"></i>
-
-            </div>
-
-            <span class="text-white font-extrabold text-base">ANH BA TỰ NHIÊN</span>
-
-          </div>
-
-          <p class="leading-relaxed">
-
-            Chỉ bán máy tính Casio, Flexio, Vinacal cho học sinh, sinh viên &amp; sĩ tử. Mua bằng cách nhắn Messenger Page Anh Ba Tự Nhiên.
-
-          </p>
-
-        </div>
-
-        <div class="space-y-2">
-
-          <h4 class="text-white font-bold text-sm">Danh Mục Máy</h4>
-
-          <ul class="space-y-1.5">
-
-            <li><a href="#products-section" class="hover:text-white transition">Casio fx-580VN X (máy thật, có serial)</a></li>
-          <li class="text-slate-500">Flexio / Vinacal — sẽ lên sau khi có máy thật</li>
-
-          </ul>
-
-        </div>
-
-        <div class="space-y-2">
-
-          <h4 class="text-white font-bold text-sm">Tiện Ích Học Sinh</h4>
-
-          <ul class="space-y-1.5">
-
-            <li><a href="#simulator-section" class="hover:text-white transition">Test máy online (SHIFT 7 ON)</a></li>
-
-            <li><a href="#serial-check-section" class="hover:text-white transition">Cách check mã seri máy Casio</a></li>
-
-            <li><a href="#tips-section" class="hover:text-white transition">Kho mẹo bấm máy giải nhanh</a></li>
-
-            <li><a href="#lookup-section" class="hover:text-white transition">Tra cứu đơn hàng &amp; bảo hành</a></li>
-
-          </ul>
-
-        </div>
-
-        <div class="space-y-2">
-
-          <h4 class="text-white font-bold text-sm">Kết Nối Với Anh Ba</h4>
-
-          <p><i class="fa-solid fa-phone mr-1.5 text-blue-400"></i> Hotline/Zalo: <strong class="hotline-display text-white">0987.xxx.xxx</strong></p>
-
-          <p><i class="fa-brands fa-facebook mr-1.5 text-blue-400"></i> <a href="https://www.facebook.com/anh3tunhien/" target="_blank" class="hover:text-white underline">fb.com/anh3tunhien</a></p>
-
-          <p><i class="fa-brands fa-tiktok mr-1.5 text-white"></i> <a href="https://www.tiktok.com/@anh3tunhien" target="_blank" class="hover:text-white underline">tiktok.com/@anh3tunhien</a></p>
-
-          <p><i class="fa-brands fa-facebook-messenger mr-1.5 text-white"></i> <a href="https://m.me/anh3tunhien" target="_blank" rel="noopener noreferrer" class="hover:text-white underline font-semibold text-slate-200">Messenger Page Anh Ba Tự Nhiên</a></p>
-
-        </div>
-
-      </div>
-
-      <div class="pt-6 border-t border-slate-800 text-center text-slate-500 text-[11px]">
-
-        © 2026 Anh Ba Tự Nhiên • Đồng hành cùng học sinh – sinh viên Việt Nam.
-
-      </div>
-
-    </div>
-
   </footer>
 
-  <!-- MOBILE STICKY BOTTOM NAVIGATION (Dễ thao tác 1 tay trên điện thoại) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/90 px-3 py-2 flex items-center justify-around text-[11px] font-semibold text-slate-600 shadow-lg mobile-bottom-nav">
-
-    <a href="#products-section" class="flex flex-col items-center gap-0.5 hover:text-blue-600">
-
-      <i class="fa-solid fa-store text-base text-blue-600"></i>
-
-      <span>Kho Máy</span>
-
-    </a>
-
-    <a href="#study-hub-section" class="flex flex-col items-center gap-0.5 hover:text-blue-600 text-blue-600 font-bold">
-
-      <i class="fa-solid fa-graduation-cap text-base"></i>
-
-      <span>Học Tập</span>
-
-    </a>
-
-    <a href="#simulator-section" class="flex flex-col items-center gap-0.5 hover:text-blue-600">
-
-      <i class="fa-solid fa-microchip text-base text-emerald-600"></i>
-
-      <span>Test Máy</span>
-
-    </a>
-
-    <a href="https://zalo.me" target="_blank" class="zalo-direct-link flex flex-col items-center gap-0.5 hover:text-blue-600">
-
-      <i class="fa-solid fa-comment-dots text-base text-sky-500"></i>
-
-      <span>Zalo Tư Vấn</span>
-
-    </a>
-
-    <a href="https://m.me/anh3tunhien" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-0.5 hover:text-blue-600"><i class="fa-brands fa-facebook-messenger text-base text-blue-600"></i><span>Messenger</span></a>
-
-  </div>
-
-  <!-- DESKTOP FLOATING CONTACT PILL -->
-
-  <div class="hidden md:flex fixed bottom-6 left-6 z-40 flex-col gap-2">
-
-    <a href="https://zalo.me" target="_blank" class="zalo-direct-link w-11 h-11 bg-blue-500 hover:bg-blue-600 text-white rounded-full flex items-center justify-center text-lg shadow-lg hover:scale-105 transition" title="Chat Zalo Với Anh Ba">
-
-      <i class="fa-solid fa-comment-dots"></i>
-
-    </a>
-
-    <a href="https://m.me/anh3tunhien" target="_blank" class="w-11 h-11 bg-blue-700 hover:bg-blue-800 text-white rounded-full flex items-center justify-center text-lg shadow-lg hover:scale-105 transition" title="Nhắn qua Messenger Page Anh Ba Tự Nhiên">
-
-      <i class="fa-brands fa-facebook-messenger"></i>
-
-    </a>
-
-  </div>
-
-  <!-- QUICK VIEW MODAL -->
-
-  <div id="quickview-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-
-    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 relative max-h-[90vh] overflow-y-auto shadow-2xl">
-
-      <button onclick="closeQuickView()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-lg">
-
-        <i class="fa-solid fa-xmark"></i>
-
-      </button>
-
-      <div id="quickview-content"></div>
-
-    </div>
-
-  </div>
-
-<!-- ORDER INTEREST FORM -->
-  <div id="order-form-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-md w-full p-6 relative max-h-[90vh] overflow-y-auto shadow-2xl">
-      <button onclick="closeOrderForm()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-lg" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
-      <div id="order-form-body">
-        <div class="text-center pb-3 mb-3 border-b border-slate-100">
-          <span class="text-[10px] uppercase font-bold tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded-full">Đặt máy</span>
-          <h3 class="text-xl font-extrabold text-slate-900 mt-2">Để lại thông tin, shop sẽ liên hệ lại</h3>
-          <p class="text-xs text-slate-500 mt-1">Shop sẽ liên hệ lại với bạn qua điện thoại hoặc Messenger. Đây không phải đặt hàng qua giỏ, web không thu tiền.</p>
-        </div>
-        <div id="order-form-machine" class="mb-3 text-xs"></div>
-        <form onsubmit="submitOrderForm(event)" class="space-y-3.5">
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1" for="of-class">Phân loại máy quan tâm *</label>
-            <select id="of-class" required class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:border-blue-500 focus:outline-none">
-              <option value="">— Chọn phân loại —</option>
-              <option>2 tem, Có nắp Đẹp</option>
-              <option>2 tem, Có nắp Trung Bình</option>
-              <option>2 tem, Có nắp Xấu</option>
-              <option>2 tem, Không nắp</option>
-              <option>1 tem, Có nắp Trung Bình</option>
-              <option>0 tem, Có nắp Xấu</option>
-              <option>0 tem, Có nắp Trung Bình</option>
-              <option>Máy chờ xác nhận model</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1" for="of-price">Mức giá quan tâm (sấp sỉ) *</label>
-            <select id="of-price" required class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:border-blue-500 focus:outline-none">
-              <option value="">— Chọn mức giá —</option>
-              <option>~399.000đ</option>
-              <option>~460.000đ</option>
-              <option>Chưa chốt — nhờ shop báo giá</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1" for="of-phone">Số điện thoại của bạn *</label>
-            <input id="of-phone" type="tel" inputmode="tel" required placeholder="Ví dụ: 0987654321" autocomplete="tel" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:border-blue-500 focus:outline-none" />
-          </div>
-          <div class="p-2.5 bg-amber-50 border border-amber-200 rounded-xl text-[11px] text-amber-900">Web chạy tĩnh trên GitHub Pages nên chưa tự gửi thông tin về shop. Khi bấm gửi, nội dung đã điền sẽ hiện ra ngay trên form để bạn sao chép 1 chạm rồi bấm mở Messenger Page Anh Ba Tự Nhiên để dán và gửi.</div>
-          <button type="submit" class="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold text-xs shadow-md transition"><i class="fa-solid fa-paper-plane mr-1"></i> Gửi thông tin</button>
-        </form>
-      </div>
-      <div id="order-form-done" class="hidden space-y-3">
-        <div class="text-center">
-          <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto text-2xl"><i class="fa-solid fa-check"></i></div>
-          <h3 class="text-lg font-extrabold text-slate-900 mt-2">Gửi tin cho shop qua Messenger</h3>
-        </div>
-        <p id="order-form-status" class="text-xs text-slate-600"></p>
-        <label class="block text-xs font-bold text-slate-700" for="order-form-message">Nội dung đã điền (dán vào khung chat Messenger rồi bấm gửi):</label>
-        <textarea id="order-form-message" readonly rows="6" onclick="this.select()" class="w-full whitespace-pre-wrap bg-slate-50 border border-slate-200 rounded-xl p-3 text-[12px] text-slate-800 focus:outline-none focus:border-blue-500"></textarea>
-        <button type="button" id="order-form-copy-btn" onclick="copyOrderFormMessage()" class="w-full py-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs transition"><i class="fa-regular fa-copy mr-1"></i> Sao chép nội dung (1 chạm)</button>
-        <button type="button" onclick="openOrderFormMessenger()" class="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold text-xs transition"><i class="fa-brands fa-facebook-messenger mr-1"></i> Mở Messenger Page Anh Ba Tự Nhiên</button>
-        <p class="text-[11px] text-slate-500">Messenger không cho web tự điền sẵn hay tự gửi tin thay bạn, nên bạn cần dán nội dung và bấm gửi. Shop sẽ liên hệ lại qua điện thoại hoặc Messenger.</p>
-        <button type="button" onclick="closeOrderForm()" class="w-full py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-semibold transition">Đóng</button>
-      </div>
-    </div>
-  </div>
-
-    <script src="app.js"></script>
-
-  <!-- UPLOAD & CONTRIBUTE DOCUMENT MODAL -->
-
-  <div id="upload-doc-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-
-    <div class="bg-white rounded-3xl max-w-lg w-full p-6 relative shadow-2xl max-h-[90vh] overflow-y-auto">
-
-      <button onclick="closeUploadDocModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-lg">
-
-        <i class="fa-solid fa-xmark"></i>
-
-      </button>
-
-      <div class="text-center pb-3 mb-4 border-b border-slate-100">
-
-        <span class="text-[10px] uppercase font-bold tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded-full">Khu Tài Liệu Học Sinh</span>
-
-        <h3 class="text-xl font-extrabold text-slate-900 mt-1.5">Tải Lên / Đóng Góp Tài Liệu</h3>
-
-        <p class="text-xs text-slate-500 mt-1">Chọn chế độ lưu riêng tư hoặc đóng góp cho cộng đồng</p>
-
-      </div>
-
-      <form id="upload-doc-form" onsubmit="handleDocUploadSubmit(event)" class="space-y-4">
-
-        
-
-        <!-- Mode Selector -->
-
-        <div>
-
-          <label class="block text-xs font-bold text-slate-700 mb-1.5">Mục đích tải lên *</label>
-
-          <div class="grid grid-cols-2 gap-2.5">
-
-            <label class="p-3 bg-slate-50 border border-slate-200 rounded-2xl cursor-pointer hover:bg-blue-50/50 transition flex items-start gap-2.5">
-
-              <input type="radio" name="upload_mode" id="upload-mode-private" value="private" checked onchange="toggleUploadMode('private')" class="mt-0.5 text-blue-600"/>
-
-              <div>
-
-                <strong class="text-xs font-bold text-slate-900 block">Dùng Cho Riêng Tôi</strong>
-
-                <span class="text-[10px] text-slate-500 block leading-tight mt-0.5">Lưu trên máy bạn (IndexedDB), xem lại &amp; tải về bất kỳ lúc nào</span>
-
-              </div>
-
-            </label>
-
-            <label class="p-3 bg-slate-50 border border-slate-200 rounded-2xl cursor-pointer hover:bg-amber-50/50 transition flex items-start gap-2.5">
-
-              <input type="radio" name="upload_mode" id="upload-mode-contrib" value="contrib" onchange="toggleUploadMode('contrib')" class="mt-0.5 text-amber-600"/>
-
-              <div>
-
-                <strong class="text-xs font-bold text-slate-900 block">Đóng Góp Cho Shop</strong>
-
-                <span class="text-[10px] text-slate-500 block leading-tight mt-0.5">Lưu chờ duyệt &amp; gửi shop qua Zalo/Messenger để duyệt đăng</span>
-
-              </div>
-
-            </label>
-
-          </div>
-
-        </div>
-
-        <!-- Notices -->
-
-        <div id="upload-notice-private" class="p-2.5 bg-emerald-50 border border-emerald-200 rounded-xl text-[11px] text-emerald-900 flex items-center gap-2">
-
-          <i class="fa-solid fa-shield-halved text-emerald-600 shrink-0"></i>
-
-          <span>File này chỉ lưu trong trình duyệt của bạn, hoàn toàn riêng tư và không gửi ra ngoài.</span>
-
-        </div>
-
-        <div id="upload-notice-contrib" class="hidden p-2.5 bg-amber-50 border border-amber-200 rounded-xl text-[11px] text-amber-950 flex items-start gap-2">
-
-          <i class="fa-solid fa-circle-info text-amber-600 shrink-0 mt-0.5"></i>
-
-          <span>Tài liệu đóng góp sẽ được shop xem lại trước khi đăng, không đăng tự động. Vui lòng chỉ gửi tài liệu do bạn tự soạn hoặc được phép chia sẻ.</span>
-
-        </div>
-
-        <!-- Title -->
-
-        <div>
-
-          <label class="block text-xs font-bold text-slate-700 mb-1">Tiêu đề tài liệu *</label>
-
-          <input type="text" id="upload-doc-title" required placeholder="VD: 50 câu trắc nghiệm số phức, sơ đồ tư duy..." class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"/>
-
-        </div>
-
-        <!-- Subject & Level -->
-
-        <div class="grid grid-cols-2 gap-2.5">
-
-          <div>
-
-            <label class="block text-xs font-bold text-slate-700 mb-1">Môn học *</label>
-
-            <select id="upload-doc-subject" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 font-medium">
-
-              <option value="Toán">Toán</option>
-
-              <option value="Vật Lý">Vật Lý</option>
-
-              <option value="Hóa Học">Hóa Học</option>
-
-              <option value="Sinh Học">Sinh Học</option>
-
-              <option value="Đại Học">Đại Học</option>
-
-              <option value="Khác">Tổng hợp / Khác</option>
-
-            </select>
-
-          </div>
-
-          <div>
-
-            <label class="block text-xs font-bold text-slate-700 mb-1">Cấp học *</label>
-
-            <select id="upload-doc-level" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 font-medium">
-
-              <option value="THPT">Cấp 3 (THPT Lớp 10–12)</option>
-
-              <option value="THCS">Cấp 2 (THCS Lớp 6–9)</option>
-
-              <option value="Đại Học">Sinh viên Đại học</option>
-
-            </select>
-
-          </div>
-
-        </div>
-
-        <!-- Description -->
-
-        <div>
-
-          <label class="block text-xs font-bold text-slate-700 mb-1">Mô tả ngắn về tài liệu</label>
-
-          <textarea id="upload-doc-desc" rows="2" placeholder="Tóm tắt nội dung chính hoặc mẹo bấm máy có trong tài liệu..." class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
-
-        </div>
-
-        <!-- Author (Visible only in contrib mode) -->
-
-        <div id="upload-author-container" class="hidden">
-
-          <label class="block text-xs font-bold text-slate-700 mb-1">Tên người đóng góp / Bút danh (Không bắt buộc)</label>
-
-          <input type="text" id="upload-doc-author" placeholder="VD: Bạn Minh Anh - Lớp 12, hoặc để trống để ẩn danh" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"/>
-
-        </div>
-
-        <!-- File Input -->
-
-        <div>
-
-          <label class="block text-xs font-bold text-slate-700 mb-1">Chọn file từ máy tính / điện thoại * (Tối đa 15 MB)</label>
-
-          <input type="file" id="upload-doc-file" required accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.webp,.txt" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-blue-600 file:text-white hover:file:bg-blue-700 cursor-pointer"/>
-
-          <span class="text-[10px] text-slate-400 block mt-1">Hỗ trợ: PDF, Word (.doc, .docx), Ảnh (.jpg, .png). Tối đa 15 MB.</span>
-
-        </div>
-
-        <!-- Copyright Commitment Checkbox -->
-
-        <div class="pt-1">
-
-          <label class="flex items-start gap-2 text-slate-600 text-[11px] cursor-pointer">
-
-            <input type="checkbox" required class="mt-0.5 rounded text-blue-600 focus:ring-blue-500"/>
-
-            <span>Tôi cam đoan đây là tài liệu do chính tôi biên soạn hoặc được phép chia sẻ, tuyệt đối không gửi tài liệu vi phạm bản quyền.</span>
-
-          </label>
-
-        </div>
-
-        <!-- Submit Buttons -->
-
-        <div class="flex items-center gap-2 pt-2">
-
-          <button type="submit" class="flex-1 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition shadow-sm flex items-center justify-center gap-1.5">
-
-            <i class="fa-solid fa-check"></i>
-
-            <span id="upload-submit-btn-text">Lưu Vào Máy Của Tôi</span>
-
-          </button>
-
-          <button type="button" onclick="closeUploadDocModal()" class="py-3 px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-semibold transition">
-
-            Hủy
-
-          </button>
-
-        </div>
-
-      </form>
-
-    </div>
-
-  </div>
-
-  <!-- CONTRIBUTION SUCCESS & SEND MODAL -->
-
-  <div id="contrib-success-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-
-    <div class="bg-white rounded-3xl max-w-md w-full p-6 relative shadow-2xl">
-
-      <button onclick="closeContribSuccessModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-lg">
-
-        <i class="fa-solid fa-xmark"></i>
-
-      </button>
-
-      <div id="contrib-success-details"></div>
-
-    </div>
-
-  </div>
-
-  <!-- IN-BROWSER DOCUMENT VIEWER MODAL -->
-
-  <div id="doc-file-viewer-modal" class="fixed inset-0 bg-slate-900/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-3 sm:p-4">
-
-    <div class="bg-white rounded-3xl max-w-4xl w-full p-4 sm:p-6 relative shadow-2xl flex flex-col max-h-[95vh]">
-
-      <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 gap-3">
-
-        <div class="flex items-center gap-2 min-w-0">
-
-          <div class="w-8 h-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-sm shrink-0">
-
-            <i class="fa-regular fa-file"></i>
-
-          </div>
-
-          <h3 id="doc-file-viewer-title" class="text-sm font-extrabold text-slate-900 truncate">Xem Tài Liệu</h3>
-
-        </div>
-
-        <button onclick="closeDocFileViewer()" class="text-slate-400 hover:text-slate-600 text-xl px-2">
-
-          <i class="fa-solid fa-xmark"></i>
-
-        </button>
-
-      </div>
-
-      <div id="doc-file-viewer-container" class="flex-1 overflow-auto"></div>
-
-    </div>
-
-  </div>
-
-  <!-- EXAM ATTEMPT HISTORY MODAL -->
-
-  <div id="exam-history-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-
-    <div class="bg-white rounded-3xl max-w-lg w-full p-6 relative shadow-2xl flex flex-col max-h-[90vh]">
-
-      <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
-
-        <div class="flex items-center gap-2.5">
-
-          <div class="w-9 h-9 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-sm font-bold">
-
-            <i class="fa-solid fa-clock-rotate-left"></i>
-
-          </div>
-
-          <div>
-
-            <h3 class="text-base font-extrabold text-slate-900">Lịch Sử Làm Bài Kiểm Tra</h3>
-
-            <p class="text-xs text-slate-500">Lưu trên trình duyệt máy bạn (localStorage)</p>
-
-          </div>
-
-        </div>
-
-        <button onclick="closeExamHistoryModal()" class="text-slate-400 hover:text-slate-600 text-lg p-1">
-
-          <i class="fa-solid fa-xmark"></i>
-
-        </button>
-
-      </div>
-
-      <div id="exam-history-list" class="flex-1 overflow-y-auto space-y-2.5 py-2">
-
-        <!-- Rendered by app.js -->
-
-      </div>
-
-      <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-3 mt-2">
-
-        <button type="button" onclick="clearExamHistory()" class="text-xs text-rose-600 hover:text-rose-700 font-bold py-2 px-3 rounded-xl hover:bg-rose-50 transition">
-
-          <i class="fa-solid fa-trash-can mr-1"></i> Xóa toàn bộ lịch sử
-
-        </button>
-
-        <button type="button" onclick="closeExamHistoryModal()" class="py-2 px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-bold transition">
-
-          Đóng
-
-        </button>
-
-      </div>
-
-    </div>
-
-  </div>
-
-  <!-- SUBMIT MY SCORE TO SHOP MODAL -->
-  <div id="submit-score-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-md w-full p-6 relative shadow-2xl">
-      <button onclick="closeSubmitScoreModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-lg">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-
-      <div class="text-center pb-3 mb-4 border-b border-slate-100">
-        <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mx-auto mb-2">
-          <i class="fa-solid fa-trophy"></i>
-        </div>
-        <h3 class="text-lg font-black text-slate-900">Gửi Điểm Lên Bảng Cộng Đồng</h3>
-        <p class="text-xs text-slate-500 mt-0.5">Xét duyệt đưa tên bạn vào Bảng Vinh Danh chính thức</p>
-      </div>
-
-      <div id="submit-score-preview" class="p-4 bg-slate-50 rounded-2xl border border-slate-200 text-xs mb-4 space-y-1.5 font-medium">
-        <!-- Rendered by JS -->
-      </div>
-
-      <p class="text-[11px] text-slate-500 mb-4 leading-relaxed">
-        Nhấn vào bên dưới để sao chép nội dung thành tích và mở Messenger Page Anh Ba Tự Nhiên hoặc Zalo gửi cho shop duyệt:
-      </p>
-
-      <div class="grid grid-cols-2 gap-3">
-        <button type="button" onclick="copyScoreMessageAndOpenMessenger()" class="py-2.5 px-3 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5 shadow-sm">
-          <i class="fa-brands fa-facebook-messenger"></i>
-          <span>Mở Messenger</span>
-        </button>
-        <button type="button" onclick="copyScoreMessageAndOpenZalo()" class="py-2.5 px-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5 shadow-sm">
-          <i class="fa-solid fa-comment-dots"></i>
-          <span>Gửi Qua Zalo</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
+  <script src="app.js"></script>
 </body>
-
 </html>
-
