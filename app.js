@@ -930,7 +930,7 @@
         `- Phân loại quan tâm: ${category}`,
         `- Mức giá quan tâm (~): ${budget}`,
         `- SĐT liên hệ: ${cleanedPhone}`,
-        `- Yêu cầu: Báo giá + gửi ảnh/clip test máy đồng kiểm COD (kèm Ebook 100 mẹo Casio & Pin Maxell Nhật).`
+        `- Yêu cầu: Báo giá + gửi ảnh/clip test máy đồng kiểm COD (tặng kèm bộ tài liệu bấm máy).`
       ].join('\n');
 
       // Lưu vào localStorage
@@ -979,8 +979,8 @@
       id: 'ebook-100',
       tag: 'Tặng kèm khi mua máy',
       isEbook: true,
-      title: 'Ebook 100 Mẹo Bấm Máy Casio THPT',
-      desc: 'Tổng hợp 100 kỹ thuật bấm máy siêu tốc Toán • Lý • Hóa cho Casio fx-580VN X (nhận qua Messenger sau khi mua máy).',
+      title: 'Bộ tài liệu bấm máy',
+      desc: 'Tổng hợp kỹ thuật bấm máy Toán • Lý • Hóa cho Casio fx-580VN X (nhận qua Messenger sau khi mua máy).',
       guide: 'Nhận bản PDF đầy đủ qua Messenger m.me/anh3tunhien kèm đơn máy.'
     },
     {
